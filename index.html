@@ -1046,8 +1046,8 @@ function parseExcelFile(data) {
         const ytdVal = Math.round(r[37] || 0);
         const ytdLYVal = Math.round(r[42] || 0);
         if (mtdVal === 0 && todayOP === 0 && lyVal === 0 && ytdVal === 0 && ytdLYVal === 0) continue;
-        // Detect the volume total row: its MTD is much larger than any single clinic
-        if (mtdVal > 10000 && (!volTotalCandidate || mtdVal > volTotalCandidate.mtd)) {
+        // Detect the volume total row: YTD > 100K (reliable year-round) or MTD much larger than any clinic
+        if ((ytdVal > 100000 || mtdVal > 10000) && (!volTotalCandidate || ytdVal > (volTotalCandidate.ytd || 0))) {
           volTotalCandidate = { mtd: mtdVal, mtdLY: lyVal, ytd: ytdVal, ytdLY: ytdLYVal, today: todayVol };
         }
         // Store ALL clinics including excluded ones (for bridge "Other")
@@ -3486,8 +3486,8 @@ function App() {
     return Object.entries(merged)
       .filter(([, d]) => d.revLY > 0 || d.volLY > 0)
       .map(([code, d]) => {
-        const hasRevLY = d.revLY > 0;
-        const hasVolLY = d.volLY > 0;
+        const hasRevLY = d.revLY > 10000;
+        const hasVolLY = d.volLY > 100;
         const revenueVar = hasRevLY ? Number(((d.revMTD - d.revLY) / d.revLY * 100).toFixed(1)) : 0;
         const volumeVar = hasVolLY ? Number(((d.volMTD - d.volLY) / d.volLY * 100).toFixed(1)) : 0;
         return {
@@ -3503,7 +3503,7 @@ function App() {
   const clinicYTDVarianceChartData = useMemo(() => {
     return clinicYTDChartData
       .map(c => {
-        const hasRevLY = c["2025"] > 0;
+        const hasRevLY = c["2025"] > 100000;
         const revenueVar = hasRevLY ? Number(((c["2026"] - c["2025"]) / c["2025"] * 100).toFixed(1)) : 0;
         // YTD volume from archives is unreliable (old archives have zero volLY)
         // Only show volume variance if the ratio is reasonable (within -80% to +100%)
