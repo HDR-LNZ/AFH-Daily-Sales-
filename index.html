@@ -5464,12 +5464,13 @@ function App() {
             if (allMonths.length === 0) return <div style={{ padding:40, textAlign:"center", color:C.textMuted, fontSize:13 }}>No monthly data available. Archive months from the sidebar to see trends.</div>;
             const chartData = allMonths.map(m => {
               const volLY = (m.clinics || []).reduce((a,c) => a + (c.volLY || 0), 0);
+              const volFromClinics = (m.clinics || []).reduce((a,c) => a + (c.vol || 0), 0);
               return {
                 name: m.month,
                 revenue: m.revenue || 0,
                 lyRevenue: m.lyRevenue || 0,
                 budget: m.budget || 0,
-                volume: m.dsr?.opMtdVolume || 0,
+                volume: m.dsr?.opMtdVolume || volFromClinics || 0,
                 volumeLY: volLY,
               };
             });
