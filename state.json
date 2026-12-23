@@ -1,0 +1,5976 @@
+[
+  {
+    "month": "Nov 2026",
+    "monthKey": "Nov-2026",
+    "revenue": 17873607,
+    "lyRevenue": 15022316,
+    "budget": 21123813,
+    "opRevenue": 10847542.91,
+    "opLY": 9117086,
+    "ipRevenue": 1142088.5899999999,
+    "ipLY": 978510.32,
+    "ipCases": 149,
+    "days": 30,
+    "topClinic": "DSU",
+    "topClinicRev": 4644990,
+    "dsr": {
+      "todayRev": 665305,
+      "mtdActual": 17873607,
+      "mtdLY": 15022316,
+      "ytdActual": 171037016,
+      "ytdLY": 164071720,
+      "ytdBudget": 177626557,
+      "opMtdVolume": 36491,
+      "daysElapsed": 30
+    },
+    "clinics": [
+      {
+        "loc": "DSU",
+        "mtd": 4644990,
+        "mtdLY": 4053222,
+        "ytd": 45815475,
+        "ytdLY": 39891041,
+        "vol": 6380,
+        "volLY": 5955
+      },
+      {
+        "loc": "Qusais",
+        "mtd": 2186882,
+        "mtdLY": 1768177,
+        "ytd": 20608402,
+        "ytdLY": 21552791,
+        "vol": 4218,
+        "volLY": 3842
+      },
+      {
+        "loc": "Silicon",
+        "mtd": 2163434,
+        "mtdLY": 1955116,
+        "ytd": 22018276,
+        "ytdLY": 21392318,
+        "vol": 4977,
+        "volLY": 4852
+      },
+      {
+        "loc": "Intl City",
+        "mtd": 1246069,
+        "mtdLY": 1097793,
+        "ytd": 11660194,
+        "ytdLY": 11352511,
+        "vol": 2667,
+        "volLY": 2757
+      },
+      {
+        "loc": "DG",
+        "mtd": 1222234,
+        "mtdLY": 1158040,
+        "ytd": 12589349,
+        "ytdLY": 14220958,
+        "vol": 3582,
+        "volLY": 3318
+      },
+      {
+        "loc": "Warqa",
+        "mtd": 1079372,
+        "mtdLY": 937382,
+        "ytd": 9992495,
+        "ytdLY": 8913578,
+        "vol": 2806,
+        "volLY": 2713
+      },
+      {
+        "loc": "Nahda",
+        "mtd": 962265,
+        "mtdLY": 934347,
+        "ytd": 9844437,
+        "ytdLY": 10505767,
+        "vol": 2130,
+        "volLY": 2414
+      },
+      {
+        "loc": "UW Mall",
+        "mtd": 937223,
+        "mtdLY": 0,
+        "ytd": 1827947,
+        "ytdLY": 0,
+        "vol": 2536,
+        "volLY": 0
+      },
+      {
+        "loc": "Arabian",
+        "mtd": 907702,
+        "mtdLY": 573828,
+        "ytd": 7390704,
+        "ytdLY": 5047877,
+        "vol": 1628,
+        "volLY": 1073
+      },
+      {
+        "loc": "Tecom",
+        "mtd": 748908,
+        "mtdLY": 726137,
+        "ytd": 6983053,
+        "ytdLY": 9038564,
+        "vol": 1684,
+        "volLY": 1899
+      },
+      {
+        "loc": "Fest Plaza",
+        "mtd": 693986,
+        "mtdLY": 620803,
+        "ytd": 6931713,
+        "ytdLY": 7697160,
+        "vol": 1293,
+        "volLY": 1392
+      },
+      {
+        "loc": "JVC",
+        "mtd": 535259,
+        "mtdLY": 0,
+        "ytd": 3783615,
+        "ytdLY": 0,
+        "vol": 1229,
+        "volLY": 0
+      },
+      {
+        "loc": "Stationed",
+        "mtd": 77626,
+        "mtdLY": 0,
+        "ytd": 845521,
+        "ytdLY": 1426135,
+        "vol": 516,
+        "volLY": 0
+      },
+      {
+        "loc": "Staff DIP",
+        "mtd": 27568,
+        "mtdLY": 28037,
+        "ytd": 349991,
+        "ytdLY": 288849,
+        "vol": 845,
+        "volLY": 932
+      },
+      {
+        "loc": "Karama",
+        "mtd": 0,
+        "mtdLY": 0,
+        "ytd": 3792030.2500000014,
+        "ytdLY": 0,
+        "vol": 2143,
+        "volLY": 2143
+      },
+      {
+        "loc": "Staff DFC",
+        "mtd": 0,
+        "mtdLY": 0,
+        "ytd": 0,
+        "ytdLY": 0,
+        "vol": 0,
+        "volLY": 0
+      }
+    ],
+    "daily": [
+      {
+        "day": 1,
+        "total": 320504,
+        "volume": 947,
+        "label": "Sun 1",
+        "fullLabel": "Sun, Nov 1"
+      },
+      {
+        "day": 2,
+        "total": 394338,
+        "volume": 1437,
+        "label": "Mon 2",
+        "fullLabel": "Mon, Nov 2"
+      },
+      {
+        "day": 3,
+        "total": 352590,
+        "volume": 1327,
+        "label": "Tue 3",
+        "fullLabel": "Tue, Nov 3"
+      },
+      {
+        "day": 4,
+        "total": 339863,
+        "volume": 1156,
+        "label": "Wed 4",
+        "fullLabel": "Wed, Nov 4"
+      },
+      {
+        "day": 5,
+        "total": 376830,
+        "volume": 1182,
+        "label": "Thu 5",
+        "fullLabel": "Thu, Nov 5"
+      },
+      {
+        "day": 6,
+        "total": 308533,
+        "volume": 1073,
+        "label": "Fri 6",
+        "fullLabel": "Fri, Nov 6"
+      },
+      {
+        "day": 7,
+        "total": 465121,
+        "volume": 1560,
+        "label": "Sat 7",
+        "fullLabel": "Sat, Nov 7"
+      },
+      {
+        "day": 8,
+        "total": 283302,
+        "volume": 969,
+        "label": "Sun 8",
+        "fullLabel": "Sun, Nov 8"
+      },
+      {
+        "day": 9,
+        "total": 403205,
+        "volume": 1328,
+        "label": "Mon 9",
+        "fullLabel": "Mon, Nov 9"
+      },
+      {
+        "day": 10,
+        "total": 357832,
+        "volume": 1272,
+        "label": "Tue 10",
+        "fullLabel": "Tue, Nov 10"
+      },
+      {
+        "day": 11,
+        "total": 353803,
+        "volume": 1287,
+        "label": "Wed 11",
+        "fullLabel": "Wed, Nov 11"
+      },
+      {
+        "day": 12,
+        "total": 314415,
+        "volume": 1187,
+        "label": "Thu 12",
+        "fullLabel": "Thu, Nov 12"
+      },
+      {
+        "day": 13,
+        "total": 293142,
+        "volume": 1160,
+        "label": "Fri 13",
+        "fullLabel": "Fri, Nov 13"
+      },
+      {
+        "day": 14,
+        "total": 468849,
+        "volume": 1509,
+        "label": "Sat 14",
+        "fullLabel": "Sat, Nov 14"
+      },
+      {
+        "day": 15,
+        "total": 334117,
+        "volume": 976,
+        "label": "Sun 15",
+        "fullLabel": "Sun, Nov 15"
+      },
+      {
+        "day": 16,
+        "total": 397775,
+        "volume": 1352,
+        "label": "Mon 16",
+        "fullLabel": "Mon, Nov 16"
+      },
+      {
+        "day": 17,
+        "total": 386208,
+        "volume": 1209,
+        "label": "Tue 17",
+        "fullLabel": "Tue, Nov 17"
+      },
+      {
+        "day": 18,
+        "total": 352191,
+        "volume": 1254,
+        "label": "Wed 18",
+        "fullLabel": "Wed, Nov 18"
+      },
+      {
+        "day": 19,
+        "total": 354661,
+        "volume": 1195,
+        "label": "Thu 19",
+        "fullLabel": "Thu, Nov 19"
+      },
+      {
+        "day": 20,
+        "total": 347053,
+        "volume": 1172,
+        "label": "Fri 20",
+        "fullLabel": "Fri, Nov 20"
+      },
+      {
+        "day": 21,
+        "total": 489942,
+        "volume": 1475,
+        "label": "Sat 21",
+        "fullLabel": "Sat, Nov 21"
+      },
+      {
+        "day": 22,
+        "total": 284524,
+        "volume": 893,
+        "label": "Sun 22",
+        "fullLabel": "Sun, Nov 22"
+      },
+      {
+        "day": 23,
+        "total": 384914,
+        "volume": 1306,
+        "label": "Mon 23",
+        "fullLabel": "Mon, Nov 23"
+      },
+      {
+        "day": 24,
+        "total": 327932,
+        "volume": 1201,
+        "label": "Tue 24",
+        "fullLabel": "Tue, Nov 24"
+      },
+      {
+        "day": 25,
+        "total": 316942,
+        "volume": 1088,
+        "label": "Wed 25",
+        "fullLabel": "Wed, Nov 25"
+      },
+      {
+        "day": 26,
+        "total": 360931,
+        "volume": 1117,
+        "label": "Thu 26",
+        "fullLabel": "Thu, Nov 26"
+      },
+      {
+        "day": 27,
+        "total": 312405,
+        "volume": 1167,
+        "label": "Fri 27",
+        "fullLabel": "Fri, Nov 27"
+      },
+      {
+        "day": 28,
+        "total": 466463,
+        "volume": 1399,
+        "label": "Sat 28",
+        "fullLabel": "Sat, Nov 28"
+      },
+      {
+        "day": 29,
+        "total": 316908,
+        "volume": 914,
+        "label": "Sun 29",
+        "fullLabel": "Sun, Nov 29"
+      },
+      {
+        "day": 30,
+        "total": 390791,
+        "volume": 1346,
+        "label": "Mon 30",
+        "fullLabel": "Mon, Nov 30"
+      }
+    ],
+    "specialties": [
+      {
+        "name": "Anesthesiology",
+        "today": 1121.0500000000002,
+        "mtdActual": 21064.94,
+        "mtdBudget": 0,
+        "mtdLY": 9484.61,
+        "ytdActual": 179115.95,
+        "ytdBudget": 0,
+        "ytdLY": 21213.32
+      },
+      {
+        "name": "Cardiology",
+        "today": 18254.11,
+        "mtdActual": 567068.21,
+        "mtdBudget": 688712.2156367971,
+        "mtdLY": 456214.99,
+        "ytdActual": 5182293.479999999,
+        "ytdBudget": 6730881.24463865,
+        "ytdLY": 4611461.93
+      },
+      {
+        "name": "Dental",
+        "today": 37609.81,
+        "mtdActual": 773880.72,
+        "mtdBudget": 744395.6546802566,
+        "mtdLY": 579970.37,
+        "ytdActual": 7755380.690000009,
+        "ytdBudget": 7275083.317703461,
+        "ytdLY": 6117313.290000004
+      },
+      {
+        "name": "Dermatology",
+        "today": 16818.460000000003,
+        "mtdActual": 388530.92999999993,
+        "mtdBudget": 536228.868003294,
+        "mtdLY": 334881.61,
+        "ytdActual": 3923821.4099999983,
+        "ytdBudget": 5240640.064936213,
+        "ytdLY": 4373530.08
+      },
+      {
+        "name": "Dietician",
+        "today": 0,
+        "mtdActual": 1420,
+        "mtdBudget": 9205.973581812732,
+        "mtdLY": 880,
+        "ytdActual": 16652.63,
+        "ytdBudget": 89971.27321630096,
+        "ytdLY": 20519.29
+      },
+      {
+        "name": "EEG Technician",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Endocrinology",
+        "today": 410.9,
+        "mtdActual": 307005.72000000003,
+        "mtdBudget": 419127.97348488006,
+        "mtdLY": 295528.25,
+        "ytdActual": 3432912.5,
+        "ytdBudget": 4096196.5706159864,
+        "ytdLY": 2980395.760000001
+      },
+      {
+        "name": "ENT",
+        "today": 17725.99,
+        "mtdActual": 381969.62999999995,
+        "mtdBudget": 458410.8588878083,
+        "mtdLY": 384455.36999999994,
+        "ytdActual": 3746560.200000003,
+        "ytdBudget": 4480113.728741868,
+        "ytdLY": 4094225.9200000004
+      },
+      {
+        "name": "Family Medicine",
+        "today": 50570.7,
+        "mtdActual": 1254177.7599999998,
+        "mtdBudget": 1251057.3830143178,
+        "mtdLY": 1003086.0800000001,
+        "ytdActual": 10886753.220000006,
+        "ytdBudget": 12226759.572591327,
+        "ytdLY": 9069793.38
+      },
+      {
+        "name": "Gastroenterology",
+        "today": 8474.12,
+        "mtdActual": 187509.14,
+        "mtdBudget": 319064.18343398016,
+        "mtdLY": 218058.58000000002,
+        "ytdActual": 2510861.959999999,
+        "ytdBudget": 3118259.091899546,
+        "ytdLY": 2403256.2000000007
+      },
+      {
+        "name": "General Practice",
+        "today": 24837.459999999995,
+        "mtdActual": 698196.0599999999,
+        "mtdBudget": 1240979.115807526,
+        "mtdLY": 748407.7,
+        "ytdActual": 7956906.850000007,
+        "ytdBudget": 12128263.251224456,
+        "ytdLY": 12039329.330000004
+      },
+      {
+        "name": "General Surgery",
+        "today": 5860.1900000000005,
+        "mtdActual": 90197.67000000001,
+        "mtdBudget": 168059.68964923196,
+        "mtdLY": 132471.94,
+        "ytdActual": 1271025.9900000014,
+        "ytdBudget": 1642470.9586338438,
+        "ytdLY": 1447665.2999999996
+      },
+      {
+        "name": "Internal Medicine",
+        "today": 27985.570000000003,
+        "mtdActual": 1312816.77,
+        "mtdBudget": 1343329.5672138997,
+        "mtdLY": 1057440.69,
+        "ytdActual": 12652590.179999987,
+        "ytdBudget": 13128548.592634404,
+        "ytdLY": 9752574.180000002
+      },
+      {
+        "name": "Neuro Surgery",
+        "today": 576.25,
+        "mtdActual": 13157.269999999999,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 163146.68,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Neurology",
+        "today": 9558.919999999998,
+        "mtdActual": 110717.25,
+        "mtdBudget": 97069.06542482381,
+        "mtdLY": 96716.53000000001,
+        "ytdActual": 1015984.7800000019,
+        "ytdBudget": 948669.614199364,
+        "ytdLY": 1576348.1800000009
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "today": 52689.3,
+        "mtdActual": 1426554.79,
+        "mtdBudget": 1772754.8177092914,
+        "mtdLY": 1242364.88,
+        "ytdActual": 14872566.760000004,
+        "ytdBudget": 17325381.898198992,
+        "ytdLY": 13293223.460000003
+      },
+      {
+        "name": "Opthalmology",
+        "today": 7641.73,
+        "mtdActual": 197141.44999999992,
+        "mtdBudget": 157991.0349020719,
+        "mtdLY": 136622.74000000002,
+        "ytdActual": 1669381.859999999,
+        "ytdBudget": 1544068.5811854647,
+        "ytdLY": 1375550.45
+      },
+      {
+        "name": "Ophthalmology",
+        "today": 0,
+        "mtdActual": 1271.75,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 1271.75,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Orthopaedics",
+        "today": 32893.5,
+        "mtdActual": 866231.0100000002,
+        "mtdBudget": 866055.0577287073,
+        "mtdLY": 610665.3099999998,
+        "ytdActual": 7958113.089999999,
+        "ytdBudget": 8464077.756339347,
+        "ytdLY": 7929038.94
+      },
+      {
+        "name": "Paediatrics",
+        "today": 43671.77,
+        "mtdActual": 1028447.63,
+        "mtdBudget": 1280411.649237464,
+        "mtdLY": 889574.7300000002,
+        "ytdActual": 7637557.200000008,
+        "ytdBudget": 12513642.940543229,
+        "ytdLY": 9122128.63
+      },
+      {
+        "name": "Physiotherapy",
+        "today": 19178.570000000003,
+        "mtdActual": 737778.8200000001,
+        "mtdBudget": 707122.2222934219,
+        "mtdLY": 558728.7699999999,
+        "ytdActual": 7679477.649999969,
+        "ytdBudget": 6910804.826223708,
+        "ytdLY": 6382751.3
+      },
+      {
+        "name": "Plastic Surgeon",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 321.88117500000334,
+        "mtdLY": 450,
+        "ytdActual": 700.6,
+        "ytdBudget": 3145.7899462499677,
+        "ytdLY": 19440.989999999998
+      },
+      {
+        "name": "Psychiatry",
+        "today": 950,
+        "mtdActual": 12857.900000000001,
+        "mtdBudget": 16128.616073428742,
+        "mtdLY": 20329.65,
+        "ytdActual": 156570.48999999996,
+        "ytdBudget": 157627.230889527,
+        "ytdLY": 63101.82
+      },
+      {
+        "name": "Pulmonology",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Rheumatology",
+        "today": 104.5,
+        "mtdActual": 26449.65,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 30281.25,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Urology",
+        "today": 12647.32,
+        "mtdActual": 244809.16999999995,
+        "mtdBudget": 496219.09623923595,
+        "mtdLY": 235052.92,
+        "ytdActual": 2485699.8400000003,
+        "ytdBudget": 4849618.94427848,
+        "ytdLY": 2094768.2400000005
+      },
+      {
+        "name": "Vascular Surgery",
+        "today": 1875.75,
+        "mtdActual": 18379.010000000002,
+        "mtdBudget": 16638.48226889492,
+        "mtdLY": 5490.03,
+        "ytdActual": 226606.19999999995,
+        "ytdBudget": 162610.22485191125,
+        "ytdLY": 124482.70000000001
+      },
+      {
+        "name": "Nursing Care",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 52.379999999999995,
+        "ytdActual": 1323.76,
+        "ytdBudget": 0,
+        "ytdLY": 52.379999999999995
+      },
+      {
+        "name": "Hair Transplant",
+        "today": 0,
+        "mtdActual": 179909.66,
+        "mtdBudget": 230818.4724679859,
+        "mtdLY": 100157.87,
+        "ytdActual": 1398036.649999999,
+        "ytdBudget": 2255821.360471164,
+        "ytdLY": 716757.1500000001
+      }
+    ],
+    "ip": {
+      "mtdActual": 1142088.5899999999,
+      "mtdLY": 978510.32,
+      "mtdBudget": 0,
+      "volume": 149,
+      "volumeLY": 141,
+      "ytdActual": 0,
+      "ytdLY": 0
+    },
+    "ipSpecs": [
+      {
+        "name": "Urology",
+        "mtdActual": 178159.96,
+        "mtdLY": 160044.28,
+        "mtdBudget": 217807.20880875218,
+        "mtdVolume": 20,
+        "mtdVolLY": 20
+      },
+      {
+        "name": "Gastroenterology",
+        "mtdActual": 86940.49999999999,
+        "mtdLY": 188282.71,
+        "mtdBudget": 187801.33196166123,
+        "mtdVolume": 17,
+        "mtdVolLY": 35
+      },
+      {
+        "name": "General Surgeon",
+        "mtdActual": 90542.74000000002,
+        "mtdLY": 189225.29999999996,
+        "mtdBudget": 318072.19900798064,
+        "mtdVolume": 17,
+        "mtdVolLY": 29
+      },
+      {
+        "name": "Orthopaedics",
+        "mtdActual": 230128.19000000003,
+        "mtdLY": 177727.15,
+        "mtdBudget": 182064.07993201326,
+        "mtdVolume": 30,
+        "mtdVolLY": 26
+      },
+      {
+        "name": "Opthalmology",
+        "mtdActual": 77837.77,
+        "mtdLY": 52106.71,
+        "mtdBudget": 86381.69545163354,
+        "mtdVolume": 11,
+        "mtdVolLY": 6
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "mtdActual": 168080.31,
+        "mtdLY": 63130.03,
+        "mtdBudget": 292740.2257244341,
+        "mtdVolume": 27,
+        "mtdVolLY": 11
+      },
+      {
+        "name": "ENT",
+        "mtdActual": 152427.81999999998,
+        "mtdLY": 117561.95999999999,
+        "mtdBudget": 122822.22132199629,
+        "mtdVolume": 12,
+        "mtdVolLY": 12
+      },
+      {
+        "name": "Vascular Surgeon",
+        "mtdActual": 119945.18,
+        "mtdLY": 30432.18,
+        "mtdBudget": 77548.66020000076,
+        "mtdVolume": 8,
+        "mtdVolLY": 2
+      },
+      {
+        "name": "Neuro Surgery",
+        "mtdActual": 38026.119999999995,
+        "mtdLY": 0,
+        "mtdBudget": 0,
+        "mtdVolume": 7,
+        "mtdVolLY": 0
+      }
+    ],
+    "summary": "Revenue AED 17.9M (+19.0% vs LY). DSU led with AED 4.6M."
+  },
+  {
+    "month": "Oct 2026",
+    "monthKey": "Oct-2026",
+    "revenue": 18854705,
+    "lyRevenue": 15890809,
+    "budget": 23174869,
+    "opRevenue": 11378433.740000002,
+    "opLY": 9589782.09,
+    "ipRevenue": 1514255.4599999997,
+    "ipLY": 972966.3099999999,
+    "ipCases": 208,
+    "days": 31,
+    "topClinic": "DSU",
+    "topClinicRev": 5104580,
+    "dsr": {
+      "todayRev": 806298,
+      "mtdActual": 18854705,
+      "mtdLY": 15890809,
+      "ytdActual": 154252484,
+      "ytdLY": 149186530,
+      "ytdBudget": 158210869,
+      "opMtdVolume": 39786,
+      "daysElapsed": 31
+    },
+    "clinics": [
+      {
+        "loc": "DSU",
+        "mtd": 5104580,
+        "mtdLY": 3966790,
+        "ytd": 42259560,
+        "ytdLY": 35837818,
+        "vol": 7091,
+        "volLY": 6341
+      },
+      {
+        "loc": "Silicon",
+        "mtd": 2354171,
+        "mtdLY": 1967691,
+        "ytd": 19854843,
+        "ytdLY": 19437201,
+        "vol": 5518,
+        "volLY": 4844
+      },
+      {
+        "loc": "Qusais",
+        "mtd": 2279802,
+        "mtdLY": 1713464,
+        "ytd": 18421520,
+        "ytdLY": 19784614,
+        "vol": 4585,
+        "volLY": 4282
+      },
+      {
+        "loc": "DG",
+        "mtd": 1357273,
+        "mtdLY": 1224468,
+        "ytd": 11367115,
+        "ytdLY": 13062917,
+        "vol": 3840,
+        "volLY": 3695
+      },
+      {
+        "loc": "Intl City",
+        "mtd": 1228701,
+        "mtdLY": 1140818,
+        "ytd": 10414125,
+        "ytdLY": 10254718,
+        "vol": 2766,
+        "volLY": 2904
+      },
+      {
+        "loc": "Warqa",
+        "mtd": 1098708,
+        "mtdLY": 966289,
+        "ytd": 8913123,
+        "ytdLY": 7976196,
+        "vol": 2955,
+        "volLY": 2896
+      },
+      {
+        "loc": "Nahda",
+        "mtd": 1059942,
+        "mtdLY": 981985,
+        "ytd": 8882171,
+        "ytdLY": 9571420,
+        "vol": 2503,
+        "volLY": 2573
+      },
+      {
+        "loc": "Arabian",
+        "mtd": 890881,
+        "mtdLY": 702099,
+        "ytd": 6483001,
+        "ytdLY": 4474049,
+        "vol": 1641,
+        "volLY": 1280
+      },
+      {
+        "loc": "UW Mall",
+        "mtd": 890725,
+        "mtdLY": 0,
+        "ytd": 890725,
+        "ytdLY": 0,
+        "vol": 2523,
+        "volLY": 0
+      },
+      {
+        "loc": "Tecom",
+        "mtd": 799803,
+        "mtdLY": 636418,
+        "ytd": 6234145,
+        "ytdLY": 8312428,
+        "vol": 1879,
+        "volLY": 1662
+      },
+      {
+        "loc": "Fest Plaza",
+        "mtd": 711895,
+        "mtdLY": 617765,
+        "ytd": 6237727,
+        "ytdLY": 7076356,
+        "vol": 1677,
+        "volLY": 1499
+      },
+      {
+        "loc": "JVC",
+        "mtd": 463455,
+        "mtdLY": 0,
+        "ytd": 3248356,
+        "ytdLY": 0,
+        "vol": 1209,
+        "volLY": 0
+      },
+      {
+        "loc": "Stationed",
+        "mtd": 78162,
+        "mtdLY": 92647,
+        "ytd": 767895,
+        "ytdLY": 1426135,
+        "vol": 584,
+        "volLY": 685
+      },
+      {
+        "loc": "Karama",
+        "mtd": 63435,
+        "mtdLY": 747030,
+        "ytd": 6564086,
+        "ytdLY": 7316864,
+        "vol": 254,
+        "volLY": 2210
+      },
+      {
+        "loc": "Staff DIP",
+        "mtd": 31313,
+        "mtdLY": 23684,
+        "ytd": 322424,
+        "ytdLY": 260812,
+        "vol": 761,
+        "volLY": 1071
+      },
+      {
+        "loc": "Staff DFC",
+        "mtd": 0,
+        "mtdLY": 0,
+        "ytd": 0,
+        "ytdLY": 0,
+        "vol": 0,
+        "volLY": 0
+      }
+    ],
+    "daily": [
+      {
+        "day": 1,
+        "total": 311302,
+        "volume": 1091,
+        "label": "Thu 1",
+        "fullLabel": "Thu, Oct 1"
+      },
+      {
+        "day": 2,
+        "total": 322030,
+        "volume": 1117,
+        "label": "Fri 2",
+        "fullLabel": "Fri, Oct 2"
+      },
+      {
+        "day": 3,
+        "total": 449315,
+        "volume": 1573,
+        "label": "Sat 3",
+        "fullLabel": "Sat, Oct 3"
+      },
+      {
+        "day": 4,
+        "total": 320384,
+        "volume": 1032,
+        "label": "Sun 4",
+        "fullLabel": "Sun, Oct 4"
+      },
+      {
+        "day": 5,
+        "total": 380411,
+        "volume": 1364,
+        "label": "Mon 5",
+        "fullLabel": "Mon, Oct 5"
+      },
+      {
+        "day": 6,
+        "total": 371457,
+        "volume": 1289,
+        "label": "Tue 6",
+        "fullLabel": "Tue, Oct 6"
+      },
+      {
+        "day": 7,
+        "total": 309928,
+        "volume": 1122,
+        "label": "Wed 7",
+        "fullLabel": "Wed, Oct 7"
+      },
+      {
+        "day": 8,
+        "total": 333431,
+        "volume": 1240,
+        "label": "Thu 8",
+        "fullLabel": "Thu, Oct 8"
+      },
+      {
+        "day": 9,
+        "total": 297674,
+        "volume": 1189,
+        "label": "Fri 9",
+        "fullLabel": "Fri, Oct 9"
+      },
+      {
+        "day": 10,
+        "total": 487466,
+        "volume": 1564,
+        "label": "Sat 10",
+        "fullLabel": "Sat, Oct 10"
+      },
+      {
+        "day": 11,
+        "total": 315011,
+        "volume": 1084,
+        "label": "Sun 11",
+        "fullLabel": "Sun, Oct 11"
+      },
+      {
+        "day": 12,
+        "total": 417174,
+        "volume": 1416,
+        "label": "Mon 12",
+        "fullLabel": "Mon, Oct 12"
+      },
+      {
+        "day": 13,
+        "total": 355711,
+        "volume": 1389,
+        "label": "Tue 13",
+        "fullLabel": "Tue, Oct 13"
+      },
+      {
+        "day": 14,
+        "total": 350611,
+        "volume": 1244,
+        "label": "Wed 14",
+        "fullLabel": "Wed, Oct 14"
+      },
+      {
+        "day": 15,
+        "total": 327226,
+        "volume": 1344,
+        "label": "Thu 15",
+        "fullLabel": "Thu, Oct 15"
+      },
+      {
+        "day": 16,
+        "total": 352392,
+        "volume": 1174,
+        "label": "Fri 16",
+        "fullLabel": "Fri, Oct 16"
+      },
+      {
+        "day": 17,
+        "total": 514125,
+        "volume": 1648,
+        "label": "Sat 17",
+        "fullLabel": "Sat, Oct 17"
+      },
+      {
+        "day": 18,
+        "total": 314997,
+        "volume": 986,
+        "label": "Sun 18",
+        "fullLabel": "Sun, Oct 18"
+      },
+      {
+        "day": 19,
+        "total": 404426,
+        "volume": 1400,
+        "label": "Mon 19",
+        "fullLabel": "Mon, Oct 19"
+      },
+      {
+        "day": 20,
+        "total": 336800,
+        "volume": 1288,
+        "label": "Tue 20",
+        "fullLabel": "Tue, Oct 20"
+      },
+      {
+        "day": 21,
+        "total": 355838,
+        "volume": 1250,
+        "label": "Wed 21",
+        "fullLabel": "Wed, Oct 21"
+      },
+      {
+        "day": 22,
+        "total": 345316,
+        "volume": 1201,
+        "label": "Thu 22",
+        "fullLabel": "Thu, Oct 22"
+      },
+      {
+        "day": 23,
+        "total": 326724,
+        "volume": 1132,
+        "label": "Fri 23",
+        "fullLabel": "Fri, Oct 23"
+      },
+      {
+        "day": 24,
+        "total": 419476,
+        "volume": 1450,
+        "label": "Sat 24",
+        "fullLabel": "Sat, Oct 24"
+      },
+      {
+        "day": 25,
+        "total": 358215,
+        "volume": 1136,
+        "label": "Sun 25",
+        "fullLabel": "Sun, Oct 25"
+      },
+      {
+        "day": 26,
+        "total": 387343,
+        "volume": 1421,
+        "label": "Mon 26",
+        "fullLabel": "Mon, Oct 26"
+      },
+      {
+        "day": 27,
+        "total": 381562,
+        "volume": 1321,
+        "label": "Tue 27",
+        "fullLabel": "Tue, Oct 27"
+      },
+      {
+        "day": 28,
+        "total": 349250,
+        "volume": 1196,
+        "label": "Wed 28",
+        "fullLabel": "Wed, Oct 28"
+      },
+      {
+        "day": 29,
+        "total": 352000,
+        "volume": 1207,
+        "label": "Thu 29",
+        "fullLabel": "Thu, Oct 29"
+      },
+      {
+        "day": 30,
+        "total": 326854,
+        "volume": 1188,
+        "label": "Fri 30",
+        "fullLabel": "Fri, Oct 30"
+      },
+      {
+        "day": 31,
+        "total": 513374,
+        "volume": 1690,
+        "label": "Sat 31",
+        "fullLabel": "Sat, Oct 31"
+      }
+    ],
+    "specialties": [
+      {
+        "name": "Anesthesiology",
+        "today": 1000.75,
+        "mtdActual": 26315,
+        "mtdBudget": 0,
+        "mtdLY": 9935.45,
+        "ytdActual": 158051.01,
+        "ytdBudget": 0,
+        "ytdLY": 11728.710000000001
+      },
+      {
+        "name": "Cardiology",
+        "today": 50980.1,
+        "mtdActual": 594664.8500000001,
+        "mtdBudget": 751322.4170582637,
+        "mtdLY": 475426.16,
+        "ytdActual": 4615225.269999998,
+        "ytdBudget": 6042169.029001854,
+        "ytdLY": 4155246.94
+      },
+      {
+        "name": "Dental",
+        "today": 31609.480000000003,
+        "mtdActual": 810482.8099999998,
+        "mtdBudget": 812067.986923851,
+        "mtdLY": 607551.7599999999,
+        "ytdActual": 6981499.970000009,
+        "ytdBudget": 6530687.6630232055,
+        "ytdLY": 5537342.920000003
+      },
+      {
+        "name": "Dermatology",
+        "today": 27476.65,
+        "mtdActual": 386650.88,
+        "mtdBudget": 584976.9469126372,
+        "mtdLY": 371954.99,
+        "ytdActual": 3535290.479999999,
+        "ytdBudget": 4704411.196932919,
+        "ytdLY": 4038648.4699999993
+      },
+      {
+        "name": "Dietician",
+        "today": 0,
+        "mtdActual": 1200,
+        "mtdBudget": 10042.880271067626,
+        "mtdLY": 2240,
+        "ytdActual": 15232.630000000001,
+        "ytdBudget": 80765.29963448824,
+        "ytdLY": 19639.29
+      },
+      {
+        "name": "EEG Technician",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Endocrinology",
+        "today": 20260.559999999998,
+        "mtdActual": 413205.5900000001,
+        "mtdBudget": 457230.5165289232,
+        "mtdLY": 281516.6,
+        "ytdActual": 3125906.78,
+        "ytdBudget": 3677068.597131107,
+        "ytdLY": 2684867.5100000007
+      },
+      {
+        "name": "ENT",
+        "today": 17743.590000000004,
+        "mtdActual": 411542.57999999996,
+        "mtdBudget": 500084.5733321142,
+        "mtdLY": 420974.3000000001,
+        "ytdActual": 3364590.570000003,
+        "ytdBudget": 4021702.86985406,
+        "ytdLY": 3709770.5500000007
+      },
+      {
+        "name": "Family Medicine",
+        "today": 57789.829999999994,
+        "mtdActual": 1405893.91,
+        "mtdBudget": 1364789.872379146,
+        "mtdLY": 1035421.5000000001,
+        "ytdActual": 9632575.46000001,
+        "ytdBudget": 10975702.18957701,
+        "ytdLY": 8066707.300000001
+      },
+      {
+        "name": "Gastroenterology",
+        "today": 5622.79,
+        "mtdActual": 199495.74,
+        "mtdBudget": 348070.0182915868,
+        "mtdLY": 253617.34999999998,
+        "ytdActual": 2323352.82,
+        "ytdBudget": 2799194.908465566,
+        "ytdLY": 2185197.62
+      },
+      {
+        "name": "General Practice",
+        "today": 29578.330000000005,
+        "mtdActual": 747252.2600000001,
+        "mtdBudget": 1353795.3990626466,
+        "mtdLY": 911725.24,
+        "ytdActual": 7258710.790000002,
+        "ytdBudget": 10887284.135416929,
+        "ytdLY": 11290921.630000005
+      },
+      {
+        "name": "General Surgery",
+        "today": 1805,
+        "mtdActual": 101145.87999999999,
+        "mtdBudget": 183337.84325369284,
+        "mtdLY": 141546.29,
+        "ytdActual": 1180828.3200000012,
+        "ytdBudget": 1474411.2689846114,
+        "ytdLY": 1315193.3599999999
+      },
+      {
+        "name": "Internal Medicine",
+        "today": 63613.74999999999,
+        "mtdActual": 1348689.58,
+        "mtdBudget": 1465450.4369604995,
+        "mtdLY": 931185.04,
+        "ytdActual": 11339773.409999995,
+        "ytdBudget": 11785219.025420502,
+        "ytdLY": 8695133.49
+      },
+      {
+        "name": "Neuro Surgery",
+        "today": 0,
+        "mtdActual": 21381.38,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 149989.41,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Neurology",
+        "today": 7180.99,
+        "mtdActual": 107331.10999999999,
+        "mtdBudget": 105893.5259179811,
+        "mtdLY": 122821.70999999998,
+        "ytdActual": 905267.5300000013,
+        "ytdBudget": 851600.54877454,
+        "ytdLY": 1479631.6500000006
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "today": 65832.04999999999,
+        "mtdActual": 1539102.3900000001,
+        "mtdBudget": 1933914.3465917977,
+        "mtdLY": 1276591.0899999999,
+        "ytdActual": 13446011.970000006,
+        "ytdBudget": 15552627.080489697,
+        "ytdLY": 12050858.580000002
+      },
+      {
+        "name": "Opthalmology",
+        "today": 19072.3,
+        "mtdActual": 214992.17999999996,
+        "mtdBudget": 172353.85625679186,
+        "mtdLY": 115298.48999999999,
+        "ytdActual": 1472240.41,
+        "ytdBudget": 1386077.5462833927,
+        "ytdLY": 1238927.71
+      },
+      {
+        "name": "Orthopaedics",
+        "today": 32759.019999999997,
+        "mtdActual": 847868.3200000001,
+        "mtdBudget": 944787.3357039681,
+        "mtdLY": 664355.6499999999,
+        "ytdActual": 7091882.080000004,
+        "ytdBudget": 7598022.69861064,
+        "ytdLY": 7318373.630000001
+      },
+      {
+        "name": "Paediatrics",
+        "today": 39917.240000000005,
+        "mtdActual": 1001384.4900000002,
+        "mtdBudget": 1396812.7082589387,
+        "mtdLY": 1075846.6,
+        "ytdActual": 6609109.570000008,
+        "ytdBudget": 11233231.291305766,
+        "ytdLY": 8232553.900000001
+      },
+      {
+        "name": "Physiotherapy",
+        "today": 30551.809999999994,
+        "mtdActual": 814405.7800000005,
+        "mtdBudget": 771406.0606836708,
+        "mtdLY": 573143.74,
+        "ytdActual": 6941698.829999978,
+        "ytdBudget": 6203682.603930284,
+        "ytdLY": 5824022.53
+      },
+      {
+        "name": "Plastic Surgeon",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 351.14309999997533,
+        "mtdLY": 0,
+        "ytdActual": 700.6,
+        "ytdBudget": 2823.9087712499645,
+        "ytdLY": 0
+      },
+      {
+        "name": "Psychiatry",
+        "today": 0,
+        "mtdActual": 15652.799999999996,
+        "mtdBudget": 17594.853898284477,
+        "mtdLY": 11764.87,
+        "ytdActual": 143712.59,
+        "ytdBudget": 141498.61481609833,
+        "ytdLY": 42772.17
+      },
+      {
+        "name": "Pulmonology",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Rheumatology",
+        "today": 30,
+        "mtdActual": 3831.6,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 3831.6,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Urology",
+        "today": 6874.73,
+        "mtdActual": 238328.77999999994,
+        "mtdBudget": 541329.923170032,
+        "mtdLY": 184938.33000000005,
+        "ytdActual": 2240890.670000001,
+        "ytdBudget": 4353399.848039244,
+        "ytdLY": 1859715.3200000003
+      },
+      {
+        "name": "Vascular Surgery",
+        "today": 3080.88,
+        "mtdActual": 32726.319999999996,
+        "mtdBudget": 18151.071566065722,
+        "mtdLY": 14942.07,
+        "ytdActual": 208227.19,
+        "ytdBudget": 145971.74258301628,
+        "ytdLY": 118992.67000000001
+      },
+      {
+        "name": "Nursing Care",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 1323.76,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Hair Transplant",
+        "today": 350,
+        "mtdActual": 94889.51,
+        "mtdBudget": 251801.9699650552,
+        "mtdLY": 106984.85999999999,
+        "ytdActual": 1218126.9899999986,
+        "ytdBudget": 2025002.8880031789,
+        "ytdLY": 616599.28
+      }
+    ],
+    "ip": {
+      "mtdActual": 1514255.4599999997,
+      "mtdLY": 972966.3099999999,
+      "mtdBudget": 0,
+      "volume": 208,
+      "volumeLY": 128,
+      "ytdActual": 0,
+      "ytdLY": 0
+    },
+    "ipSpecs": [
+      {
+        "name": "Urology",
+        "mtdActual": 239908.2499999999,
+        "mtdLY": 209236.61,
+        "mtdBudget": 254108.41027685718,
+        "mtdVolume": 27,
+        "mtdVolLY": 20
+      },
+      {
+        "name": "Gastroenterology",
+        "mtdActual": 185054.79,
+        "mtdLY": 138741.06999999998,
+        "mtdBudget": 219101.55395525382,
+        "mtdVolume": 34,
+        "mtdVolLY": 24
+      },
+      {
+        "name": "General Surgeon",
+        "mtdActual": 244206.45999999996,
+        "mtdLY": 173534.21000000002,
+        "mtdBudget": 371084.2321759477,
+        "mtdVolume": 40,
+        "mtdVolLY": 25
+      },
+      {
+        "name": "Orthopaedics",
+        "mtdActual": 268169.94000000006,
+        "mtdLY": 96714.24,
+        "mtdBudget": 212408.09325399835,
+        "mtdVolume": 35,
+        "mtdVolLY": 16
+      },
+      {
+        "name": "Opthalmology",
+        "mtdActual": 140317.06,
+        "mtdLY": 91708.48999999999,
+        "mtdBudget": 100778.64469356435,
+        "mtdVolume": 18,
+        "mtdVolLY": 11
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "mtdActual": 182930.15,
+        "mtdLY": 130406.53,
+        "mtdBudget": 341530.26334514556,
+        "mtdVolume": 29,
+        "mtdVolLY": 19
+      },
+      {
+        "name": "ENT",
+        "mtdActual": 140076.4,
+        "mtdLY": 74770.56999999999,
+        "mtdBudget": 143292.59154231753,
+        "mtdVolume": 14,
+        "mtdVolLY": 9
+      },
+      {
+        "name": "Vascular Surgeon",
+        "mtdActual": 98876.35999999999,
+        "mtdLY": 57854.59,
+        "mtdBudget": 90473.43689999364,
+        "mtdVolume": 7,
+        "mtdVolLY": 4
+      },
+      {
+        "name": "Neuro Surgery",
+        "mtdActual": 14716.05,
+        "mtdLY": 0,
+        "mtdBudget": 0,
+        "mtdVolume": 4,
+        "mtdVolLY": 0
+      }
+    ],
+    "summary": "Revenue AED 18.9M (+18.7% vs LY). DSU led with AED 5.1M."
+  },
+  {
+    "month": "Sep 2026",
+    "monthKey": "Sep-2026",
+    "revenue": 17093216,
+    "lyRevenue": 14603817,
+    "budget": 19023388,
+    "opRevenue": 10472122.229999999,
+    "opLY": 8946997.1,
+    "ipRevenue": 1133367.05,
+    "ipLY": 641840.95,
+    "ipCases": 156,
+    "days": 30,
+    "topClinic": "DSU",
+    "topClinicRev": 4552543,
+    "dsr": {
+      "todayRev": 527720,
+      "mtdActual": 17093216,
+      "mtdLY": 14603817,
+      "ytdActual": 135414293,
+      "ytdLY": 133924660,
+      "ytdBudget": 136908244,
+      "opMtdVolume": 37162,
+      "daysElapsed": 30
+    },
+    "clinics": [
+      {
+        "loc": "DSU",
+        "mtd": 4552543,
+        "mtdLY": 3348568,
+        "ytd": 20048161.400000002,
+        "ytdLY": 4288886,
+        "vol": 6408,
+        "volLY": 5248
+      },
+      {
+        "loc": "Silicon",
+        "mtd": 2162662,
+        "mtdLY": 1880174,
+        "ytd": 11461835.340000005,
+        "ytdLY": 2102023,
+        "vol": 5236,
+        "volLY": 4634
+      },
+      {
+        "loc": "Qusais",
+        "mtd": 1971559,
+        "mtdLY": 1825315,
+        "ytd": 10043091.180000003,
+        "ytdLY": 2229443,
+        "vol": 4112,
+        "volLY": 3802
+      },
+      {
+        "loc": "Intl City",
+        "mtd": 1278020,
+        "mtdLY": 979302,
+        "ytd": 5975593.670000002,
+        "ytdLY": 1200968,
+        "vol": 2700,
+        "volLY": 2472
+      },
+      {
+        "loc": "DG",
+        "mtd": 1203143,
+        "mtdLY": 1086294,
+        "ytd": 7476101.950000005,
+        "ytdLY": 1416241,
+        "vol": 3608,
+        "volLY": 3226
+      },
+      {
+        "loc": "Nahda",
+        "mtd": 1040519,
+        "mtdLY": 974003,
+        "ytd": 5189663.740000006,
+        "ytdLY": 1177287,
+        "vol": 2624,
+        "volLY": 2458
+      },
+      {
+        "loc": "Warqa",
+        "mtd": 977304,
+        "mtdLY": 880189,
+        "ytd": 5346001.04,
+        "ytdLY": 885006,
+        "vol": 2690,
+        "volLY": 2538
+      },
+      {
+        "loc": "Karama",
+        "mtd": 836181,
+        "mtdLY": 700931,
+        "ytd": 3728595.2100000014,
+        "ytdLY": 754810,
+        "vol": 2501,
+        "volLY": 2246
+      },
+      {
+        "loc": "Arabian",
+        "mtd": 800105,
+        "mtdLY": 614364,
+        "ytd": 4168924.7500000033,
+        "ytdLY": 871119,
+        "vol": 1409,
+        "volLY": 1090
+      },
+      {
+        "loc": "Fest Plaza",
+        "mtd": 719690,
+        "mtdLY": 632220,
+        "ytd": 2888570.800000004,
+        "ytdLY": 760331,
+        "vol": 1721,
+        "volLY": 21
+      },
+      {
+        "loc": "Tecom",
+        "mtd": 697527,
+        "mtdLY": 635502,
+        "ytd": 3471312.7700000014,
+        "ytdLY": 844852,
+        "vol": 1677,
+        "volLY": 1454
+      },
+      {
+        "loc": "JVC",
+        "mtd": 386901,
+        "mtdLY": 0,
+        "ytd": 1939320.27,
+        "ytdLY": 607894,
+        "vol": 1073,
+        "volLY": 0
+      },
+      {
+        "loc": "Stationed",
+        "mtd": 66421.56999999998,
+        "mtdLY": 0,
+        "ytd": 689732.5899999999,
+        "ytdLY": 0,
+        "vol": 0,
+        "volLY": 0
+      },
+      {
+        "loc": "Staff DIP",
+        "mtd": 31715.13,
+        "mtdLY": 0,
+        "ytd": 291111.21000000037,
+        "ytdLY": 0,
+        "vol": 0,
+        "volLY": 0
+      },
+      {
+        "loc": "Staff DFC",
+        "mtd": 0,
+        "mtdLY": 0,
+        "ytd": 0,
+        "ytdLY": 0,
+        "vol": 0,
+        "volLY": 0
+      }
+    ],
+    "daily": [
+      {
+        "day": 1,
+        "total": 293163,
+        "volume": 1106,
+        "label": "Tue 1",
+        "fullLabel": "Tue, Sep 1"
+      },
+      {
+        "day": 2,
+        "total": 296741,
+        "volume": 1031,
+        "label": "Wed 2",
+        "fullLabel": "Wed, Sep 2"
+      },
+      {
+        "day": 3,
+        "total": 345588,
+        "volume": 1124,
+        "label": "Thu 3",
+        "fullLabel": "Thu, Sep 3"
+      },
+      {
+        "day": 4,
+        "total": 271742,
+        "volume": 1112,
+        "label": "Fri 4",
+        "fullLabel": "Fri, Sep 4"
+      },
+      {
+        "day": 5,
+        "total": 458570,
+        "volume": 1503,
+        "label": "Sat 5",
+        "fullLabel": "Sat, Sep 5"
+      },
+      {
+        "day": 6,
+        "total": 295915,
+        "volume": 942,
+        "label": "Sun 6",
+        "fullLabel": "Sun, Sep 6"
+      },
+      {
+        "day": 7,
+        "total": 382379,
+        "volume": 1429,
+        "label": "Mon 7",
+        "fullLabel": "Mon, Sep 7"
+      },
+      {
+        "day": 8,
+        "total": 326463,
+        "volume": 1144,
+        "label": "Tue 8",
+        "fullLabel": "Tue, Sep 8"
+      },
+      {
+        "day": 9,
+        "total": 311717,
+        "volume": 1192,
+        "label": "Wed 9",
+        "fullLabel": "Wed, Sep 9"
+      },
+      {
+        "day": 10,
+        "total": 337412,
+        "volume": 1199,
+        "label": "Thu 10",
+        "fullLabel": "Thu, Sep 10"
+      },
+      {
+        "day": 11,
+        "total": 303214,
+        "volume": 1117,
+        "label": "Fri 11",
+        "fullLabel": "Fri, Sep 11"
+      },
+      {
+        "day": 12,
+        "total": 447281,
+        "volume": 1554,
+        "label": "Sat 12",
+        "fullLabel": "Sat, Sep 12"
+      },
+      {
+        "day": 13,
+        "total": 326680,
+        "volume": 1110,
+        "label": "Sun 13",
+        "fullLabel": "Sun, Sep 13"
+      },
+      {
+        "day": 14,
+        "total": 335878,
+        "volume": 1345,
+        "label": "Mon 14",
+        "fullLabel": "Mon, Sep 14"
+      },
+      {
+        "day": 15,
+        "total": 336251,
+        "volume": 1318,
+        "label": "Tue 15",
+        "fullLabel": "Tue, Sep 15"
+      },
+      {
+        "day": 16,
+        "total": 311669,
+        "volume": 1130,
+        "label": "Wed 16",
+        "fullLabel": "Wed, Sep 16"
+      },
+      {
+        "day": 17,
+        "total": 342916,
+        "volume": 1114,
+        "label": "Thu 17",
+        "fullLabel": "Thu, Sep 17"
+      },
+      {
+        "day": 18,
+        "total": 309739,
+        "volume": 1134,
+        "label": "Fri 18",
+        "fullLabel": "Fri, Sep 18"
+      },
+      {
+        "day": 19,
+        "total": 467784,
+        "volume": 1627,
+        "label": "Sat 19",
+        "fullLabel": "Sat, Sep 19"
+      },
+      {
+        "day": 20,
+        "total": 334029,
+        "volume": 1114,
+        "label": "Sun 20",
+        "fullLabel": "Sun, Sep 20"
+      },
+      {
+        "day": 21,
+        "total": 399534,
+        "volume": 1458,
+        "label": "Mon 21",
+        "fullLabel": "Mon, Sep 21"
+      },
+      {
+        "day": 22,
+        "total": 350136,
+        "volume": 1285,
+        "label": "Tue 22",
+        "fullLabel": "Tue, Sep 22"
+      },
+      {
+        "day": 23,
+        "total": 367377,
+        "volume": 1205,
+        "label": "Wed 23",
+        "fullLabel": "Wed, Sep 23"
+      },
+      {
+        "day": 24,
+        "total": 312832,
+        "volume": 1166,
+        "label": "Thu 24",
+        "fullLabel": "Thu, Sep 24"
+      },
+      {
+        "day": 25,
+        "total": 303900,
+        "volume": 1123,
+        "label": "Fri 25",
+        "fullLabel": "Fri, Sep 25"
+      },
+      {
+        "day": 26,
+        "total": 501440,
+        "volume": 1638,
+        "label": "Sat 26",
+        "fullLabel": "Sat, Sep 26"
+      },
+      {
+        "day": 27,
+        "total": 330763,
+        "volume": 1146,
+        "label": "Sun 27",
+        "fullLabel": "Sun, Sep 27"
+      },
+      {
+        "day": 28,
+        "total": 396099,
+        "volume": 1433,
+        "label": "Mon 28",
+        "fullLabel": "Mon, Sep 28"
+      },
+      {
+        "day": 29,
+        "total": 352014,
+        "volume": 1187,
+        "label": "Tue 29",
+        "fullLabel": "Tue, Sep 29"
+      },
+      {
+        "day": 30,
+        "total": 322337,
+        "volume": 1115,
+        "label": "Wed 30",
+        "fullLabel": "Wed, Sep 30"
+      }
+    ],
+    "specialties": [
+      {
+        "name": "Anesthesiology",
+        "today": 614.75,
+        "mtdActual": 17951.059999999998,
+        "mtdBudget": 0,
+        "mtdLY": 1593.25,
+        "ytdActual": 131736.00999999998,
+        "ytdBudget": 0,
+        "ytdLY": 1793.26
+      },
+      {
+        "name": "Cardiology",
+        "today": 11216.189999999999,
+        "mtdActual": 467529.58,
+        "mtdBudget": 626102.0142152641,
+        "mtdLY": 506032.24,
+        "ytdActual": 4020560.4199999995,
+        "ytdBudget": 5290846.6119435895,
+        "ytdLY": 3679820.7800000003
+      },
+      {
+        "name": "Dental",
+        "today": 34149.689999999995,
+        "mtdActual": 769057.0300000001,
+        "mtdBudget": 676723.3224365902,
+        "mtdLY": 505537.45999999996,
+        "ytdActual": 6171017.160000007,
+        "ytdBudget": 5718619.676099355,
+        "ytdLY": 4929791.160000002
+      },
+      {
+        "name": "Dermatology",
+        "today": 4905.5,
+        "mtdActual": 363097.31999999995,
+        "mtdBudget": 487480.7890938988,
+        "mtdLY": 384078.64,
+        "ytdActual": 3148639.6,
+        "ytdBudget": 4119434.250020281,
+        "ytdLY": 3666693.4799999995
+      },
+      {
+        "name": "Dietician",
+        "today": 0,
+        "mtdActual": 1840,
+        "mtdBudget": 8369.066892556948,
+        "mtdLY": 3096.19,
+        "ytdActual": 14032.630000000001,
+        "ytdBudget": 70722.4193634206,
+        "ytdLY": 17399.29
+      },
+      {
+        "name": "EEG Technician",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 66.67
+      },
+      {
+        "name": "Endocrinology",
+        "today": 10309.939999999999,
+        "mtdActual": 418211.44000000006,
+        "mtdBudget": 381025.43044079636,
+        "mtdLY": 290513.14,
+        "ytdActual": 2712701.19,
+        "ytdBudget": 3219838.0806021835,
+        "ytdLY": 2403350.91
+      },
+      {
+        "name": "ENT",
+        "today": 10722.759999999998,
+        "mtdActual": 376728.0899999999,
+        "mtdBudget": 416737.144443458,
+        "mtdLY": 355554.13,
+        "ytdActual": 2953047.990000001,
+        "ytdBudget": 3521618.296521947,
+        "ytdLY": 3288796.2500000005
+      },
+      {
+        "name": "Family Medicine",
+        "today": 36490.9,
+        "mtdActual": 1168874.1899999995,
+        "mtdBudget": 1137324.8936493688,
+        "mtdLY": 915762.6800000002,
+        "ytdActual": 8226681.550000009,
+        "ytdBudget": 9610912.317197863,
+        "ytdLY": 7031285.800000001
+      },
+      {
+        "name": "Gastroenterology",
+        "today": 5041.59,
+        "mtdActual": 253086.92,
+        "mtdBudget": 290058.34857634275,
+        "mtdLY": 178199.74,
+        "ytdActual": 2123857.079999999,
+        "ytdBudget": 2451124.8901739796,
+        "ytdLY": 1931580.2700000003
+      },
+      {
+        "name": "General Practice",
+        "today": 20766.99,
+        "mtdActual": 719569.3599999998,
+        "mtdBudget": 1128162.8325522854,
+        "mtdLY": 936648.51,
+        "ytdActual": 6511458.5299999975,
+        "ytdBudget": 9533488.736354282,
+        "ytdLY": 10379196.39
+      },
+      {
+        "name": "General Surgery",
+        "today": 2008.2,
+        "mtdActual": 134477.02999999997,
+        "mtdBudget": 152781.53604475484,
+        "mtdLY": 111466.56999999998,
+        "ytdActual": 1079682.4400000009,
+        "ytdBudget": 1291073.425730919,
+        "ytdLY": 1173647.07
+      },
+      {
+        "name": "Internal Medicine",
+        "today": 38336.06,
+        "mtdActual": 1326554.4799999995,
+        "mtdBudget": 1221208.6974671695,
+        "mtdLY": 920881.3,
+        "ytdActual": 9991083.830000008,
+        "ytdBudget": 10319768.58846,
+        "ytdLY": 7763948.45
+      },
+      {
+        "name": "Neuro Surgery",
+        "today": 217.88,
+        "mtdActual": 20754.120000000003,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 128608.03000000001,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Neurology",
+        "today": 6230.25,
+        "mtdActual": 63337.420000000006,
+        "mtdBudget": 88244.60493165714,
+        "mtdLY": 131056.73000000001,
+        "ytdActual": 797936.4200000011,
+        "ytdBudget": 745707.0228565591,
+        "ytdLY": 1356809.9400000004
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "today": 43746.38,
+        "mtdActual": 1414399.9399999997,
+        "mtdBudget": 1611595.2888266123,
+        "mtdLY": 1164265.3299999998,
+        "ytdActual": 11906909.58000001,
+        "ytdBudget": 13618712.733897898,
+        "ytdLY": 10774267.490000002
+      },
+      {
+        "name": "Opthalmology",
+        "today": 10213.81,
+        "mtdActual": 169497.66999999998,
+        "mtdBudget": 143628.2135473367,
+        "mtdLY": 116287.30000000002,
+        "ytdActual": 1257248.2300000007,
+        "ytdBudget": 1213723.6900266006,
+        "ytdLY": 1123629.22
+      },
+      {
+        "name": "Orthopaedics",
+        "today": 21715.52,
+        "mtdActual": 752511.78,
+        "mtdBudget": 787322.7797533623,
+        "mtdLY": 636059.7099999998,
+        "ytdActual": 6244013.760000004,
+        "ytdBudget": 6653235.362906671,
+        "ytdLY": 6654017.9799999995
+      },
+      {
+        "name": "Paediatrics",
+        "today": 30242.370000000003,
+        "mtdActual": 970156.2599999998,
+        "mtdBudget": 1164010.5902158646,
+        "mtdLY": 950546.32,
+        "ytdActual": 5607725.0800000075,
+        "ytdBudget": 9836418.583046822,
+        "ytdLY": 7156707.3
+      },
+      {
+        "name": "Physiotherapy",
+        "today": 19116.65,
+        "mtdActual": 704991.4,
+        "mtdBudget": 642838.3839031046,
+        "mtdLY": 502238.68,
+        "ytdActual": 6127293.04999999,
+        "ytdBudget": 5432276.543246614,
+        "ytdLY": 5250878.790000001
+      },
+      {
+        "name": "Plastic Surgeon",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 292.61925000000014,
+        "mtdLY": 210,
+        "ytdActual": 700.6,
+        "ytdBudget": 2472.7656712499884,
+        "ytdLY": 18990.989999999998
+      },
+      {
+        "name": "Psychiatry",
+        "today": 2877.25,
+        "mtdActual": 21101.809999999998,
+        "mtdBudget": 14662.378248571438,
+        "mtdLY": 7690.66,
+        "ytdActual": 128059.7900000001,
+        "ytdBudget": 123903.76091781384,
+        "ytdLY": 31007.300000000007
+      },
+      {
+        "name": "Pulmonology",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Registered Nurse",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Urology",
+        "today": 10750.32,
+        "mtdActual": 232547.88999999998,
+        "mtdBudget": 451108.269308392,
+        "mtdLY": 191441.26,
+        "ytdActual": 2002561.8900000006,
+        "ytdBudget": 3812069.924869212,
+        "ytdLY": 1674776.9900000002
+      },
+      {
+        "name": "Vascular Surgery",
+        "today": 1099.29,
+        "mtdActual": 19330.769999999997,
+        "mtdBudget": 15125.892971722506,
+        "mtdLY": 10382.52,
+        "ytdActual": 175500.87,
+        "ytdBudget": 127820.67101695057,
+        "ytdLY": 104050.60000000002
+      },
+      {
+        "name": "Nursing Care",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 1323.76,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Hair Transplant",
+        "today": 1904.76,
+        "mtdActual": 86516.67000000001,
+        "mtdBudget": 209834.97497089423,
+        "mtdLY": 127454.74,
+        "ytdActual": 1123237.479999999,
+        "ytdBudget": 1773200.9180381238,
+        "ytdLY": 509614.42
+      }
+    ],
+    "ip": {
+      "mtdActual": 1133367.05,
+      "mtdLY": 641840.95,
+      "mtdBudget": 0,
+      "volume": 156,
+      "volumeLY": 94,
+      "ytdActual": 0,
+      "ytdLY": 0
+    },
+    "ipSpecs": [
+      {
+        "name": "Urology",
+        "mtdActual": 262364.83999999997,
+        "mtdLY": 117672.34,
+        "mtdBudget": 169405.6068512501,
+        "mtdVolume": 31,
+        "mtdVolLY": 13
+      },
+      {
+        "name": "Gastroenterology",
+        "mtdActual": 156399.23000000004,
+        "mtdLY": 48398.55,
+        "mtdBudget": 146067.70263684622,
+        "mtdVolume": 26,
+        "mtdVolLY": 9
+      },
+      {
+        "name": "General Surgeon",
+        "mtdActual": 96202.46000000002,
+        "mtdLY": 169788.19,
+        "mtdBudget": 247389.48811731595,
+        "mtdVolume": 17,
+        "mtdVolLY": 24
+      },
+      {
+        "name": "Orthopaedics",
+        "mtdActual": 121389.54999999999,
+        "mtdLY": 45831.93,
+        "mtdBudget": 141605.3955026756,
+        "mtdVolume": 18,
+        "mtdVolLY": 22
+      },
+      {
+        "name": "Opthalmology",
+        "mtdActual": 175312.35999999996,
+        "mtdLY": 30262.719999999998,
+        "mtdBudget": 67185.76312904767,
+        "mtdVolume": 22,
+        "mtdVolLY": 0
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "mtdActual": 192949.16,
+        "mtdLY": 82951.31999999999,
+        "mtdBudget": 227686.84223011322,
+        "mtdVolume": 30,
+        "mtdVolLY": 14
+      },
+      {
+        "name": "ENT",
+        "mtdActual": 97110.73999999999,
+        "mtdLY": 41705.189999999995,
+        "mtdBudget": 95528.39436155175,
+        "mtdVolume": 8,
+        "mtdVolLY": 6
+      },
+      {
+        "name": "Vascular Surgeon",
+        "mtdActual": 24022.47,
+        "mtdLY": 105230.71,
+        "mtdBudget": 60315.62460000003,
+        "mtdVolume": 2,
+        "mtdVolLY": 6
+      },
+      {
+        "name": "Neuro Surgery",
+        "mtdActual": 7616.24,
+        "mtdLY": 0,
+        "mtdBudget": 0,
+        "mtdVolume": 2,
+        "mtdVolLY": 0
+      }
+    ],
+    "summary": "Revenue AED 17.1M (+17.0% vs LY). DSU led with AED 4.6M."
+  },
+  {
+    "month": "Aug 2026",
+    "monthKey": "Aug-2026",
+    "revenue": 15003504,
+    "lyRevenue": 14055591,
+    "budget": 15682962,
+    "opRevenue": 8919764.260000002,
+    "opLY": 8356218.480000001,
+    "ipRevenue": 1133126.31,
+    "ipLY": 1085989.44,
+    "ipCases": 143,
+    "days": 31,
+    "topClinic": "DSU",
+    "topClinicRev": 4425826,
+    "dsr": {
+      "todayRev": 566365,
+      "mtdActual": 15003504,
+      "mtdLY": 14055591,
+      "ytdActual": 118321077,
+      "ytdLY": 119749363,
+      "ytdBudget": 119516891,
+      "opMtdVolume": 30221,
+      "daysElapsed": 31
+    },
+    "clinics": [
+      {
+        "loc": "DSU",
+        "mtd": 4425826,
+        "mtdLY": 3959632,
+        "ytd": 17562500.070000004,
+        "ytdLY": 123988,
+        "vol": 5816,
+        "volLY": 5952
+      },
+      {
+        "loc": "Silicon",
+        "mtd": 1903573,
+        "mtdLY": 1793495,
+        "ytd": 10050046.520000005,
+        "ytdLY": 54246,
+        "vol": 4649,
+        "volLY": 5199
+      },
+      {
+        "loc": "Qusais",
+        "mtd": 1817383,
+        "mtdLY": 1901242,
+        "ytd": 8825876.630000003,
+        "ytdLY": 57534,
+        "vol": 3156,
+        "volLY": 4103
+      },
+      {
+        "loc": "Intl City",
+        "mtd": 1064090,
+        "mtdLY": 945037,
+        "ytd": 5131942.589999999,
+        "ytdLY": 30993,
+        "vol": 2288,
+        "volLY": 2868
+      },
+      {
+        "loc": "DG",
+        "mtd": 1062129,
+        "mtdLY": 1191355,
+        "ytd": 6556273.710000003,
+        "ytdLY": 36548,
+        "vol": 2701,
+        "volLY": 3635
+      },
+      {
+        "loc": "Nahda",
+        "mtd": 873850,
+        "mtdLY": 797868,
+        "ytd": 4496200.690000001,
+        "ytdLY": 30382,
+        "vol": 2110,
+        "volLY": 2133
+      },
+      {
+        "loc": "Karama",
+        "mtd": 752844,
+        "mtdLY": 742496,
+        "ytd": 3256906.0400000014,
+        "ytdLY": 19479,
+        "vol": 2084,
+        "volLY": 2523
+      },
+      {
+        "loc": "Warqa",
+        "mtd": 723618,
+        "mtdLY": 640874,
+        "ytd": 4691659.68,
+        "ytdLY": 22839,
+        "vol": 2027,
+        "volLY": 2119
+      },
+      {
+        "loc": "Fest Plaza",
+        "mtd": 588779,
+        "mtdLY": 566412,
+        "ytd": 2482324.050000001,
+        "ytdLY": 19621,
+        "vol": 1025,
+        "volLY": 1
+      },
+      {
+        "loc": "Tecom",
+        "mtd": 575469,
+        "mtdLY": 706900,
+        "ytd": 3052989.180000002,
+        "ytdLY": 21803,
+        "vol": 1373,
+        "volLY": 2178
+      },
+      {
+        "loc": "Arabian",
+        "mtd": 404857,
+        "mtdLY": 318315,
+        "ytd": 3584718.9100000025,
+        "ytdLY": 22480,
+        "vol": 1022,
+        "volLY": 609
+      },
+      {
+        "loc": "JVC",
+        "mtd": 325343,
+        "mtdLY": 0,
+        "ytd": 1661629.58,
+        "ytdLY": 15688,
+        "vol": 705,
+        "volLY": 0
+      },
+      {
+        "loc": "Stationed",
+        "mtd": 70658.19,
+        "mtdLY": 0,
+        "ytd": 623311.0199999999,
+        "ytdLY": 0,
+        "vol": 0,
+        "volLY": 0
+      },
+      {
+        "loc": "Staff DIP",
+        "mtd": 33050.11,
+        "mtdLY": 0,
+        "ytd": 259396.08000000034,
+        "ytdLY": 0,
+        "vol": 0,
+        "volLY": 0
+      },
+      {
+        "loc": "Staff DFC",
+        "mtd": 0,
+        "mtdLY": 0,
+        "ytd": 0,
+        "ytdLY": 0,
+        "vol": 0,
+        "volLY": 0
+      }
+    ],
+    "daily": [
+      {
+        "day": 1,
+        "total": 353990,
+        "volume": 1103,
+        "label": "Sat 1",
+        "fullLabel": "Sat, Aug 1"
+      },
+      {
+        "day": 2,
+        "total": 225849,
+        "volume": 721,
+        "label": "Sun 2",
+        "fullLabel": "Sun, Aug 2"
+      },
+      {
+        "day": 3,
+        "total": 308284,
+        "volume": 1060,
+        "label": "Mon 3",
+        "fullLabel": "Mon, Aug 3"
+      },
+      {
+        "day": 4,
+        "total": 268895,
+        "volume": 941,
+        "label": "Tue 4",
+        "fullLabel": "Tue, Aug 4"
+      },
+      {
+        "day": 5,
+        "total": 303198,
+        "volume": 964,
+        "label": "Wed 5",
+        "fullLabel": "Wed, Aug 5"
+      },
+      {
+        "day": 6,
+        "total": 254540,
+        "volume": 919,
+        "label": "Thu 6",
+        "fullLabel": "Thu, Aug 6"
+      },
+      {
+        "day": 7,
+        "total": 250739,
+        "volume": 893,
+        "label": "Fri 7",
+        "fullLabel": "Fri, Aug 7"
+      },
+      {
+        "day": 8,
+        "total": 376463,
+        "volume": 1151,
+        "label": "Sat 8",
+        "fullLabel": "Sat, Aug 8"
+      },
+      {
+        "day": 9,
+        "total": 227937,
+        "volume": 690,
+        "label": "Sun 9",
+        "fullLabel": "Sun, Aug 9"
+      },
+      {
+        "day": 10,
+        "total": 333800,
+        "volume": 1146,
+        "label": "Mon 10",
+        "fullLabel": "Mon, Aug 10"
+      },
+      {
+        "day": 11,
+        "total": 327799,
+        "volume": 1016,
+        "label": "Tue 11",
+        "fullLabel": "Tue, Aug 11"
+      },
+      {
+        "day": 12,
+        "total": 253685,
+        "volume": 906,
+        "label": "Wed 12",
+        "fullLabel": "Wed, Aug 12"
+      },
+      {
+        "day": 13,
+        "total": 297764,
+        "volume": 1059,
+        "label": "Thu 13",
+        "fullLabel": "Thu, Aug 13"
+      },
+      {
+        "day": 14,
+        "total": 250167,
+        "volume": 1044,
+        "label": "Fri 14",
+        "fullLabel": "Fri, Aug 14"
+      },
+      {
+        "day": 15,
+        "total": 365176,
+        "volume": 1151,
+        "label": "Sat 15",
+        "fullLabel": "Sat, Aug 15"
+      },
+      {
+        "day": 16,
+        "total": 233938,
+        "volume": 731,
+        "label": "Sun 16",
+        "fullLabel": "Sun, Aug 16"
+      },
+      {
+        "day": 17,
+        "total": 299363,
+        "volume": 1088,
+        "label": "Mon 17",
+        "fullLabel": "Mon, Aug 17"
+      },
+      {
+        "day": 18,
+        "total": 295302,
+        "volume": 1000,
+        "label": "Tue 18",
+        "fullLabel": "Tue, Aug 18"
+      },
+      {
+        "day": 19,
+        "total": 255551,
+        "volume": 912,
+        "label": "Wed 19",
+        "fullLabel": "Wed, Aug 19"
+      },
+      {
+        "day": 20,
+        "total": 244563,
+        "volume": 933,
+        "label": "Thu 20",
+        "fullLabel": "Thu, Aug 20"
+      },
+      {
+        "day": 21,
+        "total": 255592,
+        "volume": 895,
+        "label": "Fri 21",
+        "fullLabel": "Fri, Aug 21"
+      },
+      {
+        "day": 22,
+        "total": 369826,
+        "volume": 1145,
+        "label": "Sat 22",
+        "fullLabel": "Sat, Aug 22"
+      },
+      {
+        "day": 23,
+        "total": 226014,
+        "volume": 786,
+        "label": "Sun 23",
+        "fullLabel": "Sun, Aug 23"
+      },
+      {
+        "day": 24,
+        "total": 272465,
+        "volume": 1030,
+        "label": "Mon 24",
+        "fullLabel": "Mon, Aug 24"
+      },
+      {
+        "day": 25,
+        "total": 273585,
+        "volume": 958,
+        "label": "Tue 25",
+        "fullLabel": "Tue, Aug 25"
+      },
+      {
+        "day": 26,
+        "total": 248135,
+        "volume": 878,
+        "label": "Wed 26",
+        "fullLabel": "Wed, Aug 26"
+      },
+      {
+        "day": 27,
+        "total": 280069,
+        "volume": 959,
+        "label": "Thu 27",
+        "fullLabel": "Thu, Aug 27"
+      },
+      {
+        "day": 28,
+        "total": 302781,
+        "volume": 880,
+        "label": "Fri 28",
+        "fullLabel": "Fri, Aug 28"
+      },
+      {
+        "day": 29,
+        "total": 343491,
+        "volume": 1180,
+        "label": "Sat 29",
+        "fullLabel": "Sat, Aug 29"
+      },
+      {
+        "day": 30,
+        "total": 262776,
+        "volume": 872,
+        "label": "Sun 30",
+        "fullLabel": "Sun, Aug 30"
+      },
+      {
+        "day": 31,
+        "total": 373040,
+        "volume": 1197,
+        "label": "Mon 31",
+        "fullLabel": "Mon, Aug 31"
+      }
+    ],
+    "specialties": [
+      {
+        "name": "Anesthesiology",
+        "today": 529.12,
+        "mtdActual": 16792.18,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 113784.94999999998,
+        "ytdBudget": 0,
+        "ytdLY": 200.01000000000008
+      },
+      {
+        "name": "Cardiology",
+        "today": 23533.35,
+        "mtdActual": 438262.00999999995,
+        "mtdBudget": 500881.611372211,
+        "mtdLY": 426665.85000000003,
+        "ytdActual": 3553030.839999999,
+        "ytdBudget": 4664744.597728326,
+        "ytdLY": 3173788.5400000005
+      },
+      {
+        "name": "Dental",
+        "today": 26972.309999999998,
+        "mtdActual": 739736.7999999998,
+        "mtdBudget": 541378.6579492721,
+        "mtdLY": 604666.34,
+        "ytdActual": 5401960.1300000055,
+        "ytdBudget": 5041896.353662766,
+        "ytdLY": 4424253.700000002
+      },
+      {
+        "name": "Dermatology",
+        "today": 18107.170000000002,
+        "mtdActual": 202192.12999999998,
+        "mtdBudget": 389984.63127511897,
+        "mtdLY": 302727.63999999996,
+        "ytdActual": 2785542.2799999993,
+        "ytdBudget": 3631953.460926382,
+        "ytdLY": 3282614.839999999
+      },
+      {
+        "name": "Dietician",
+        "today": 140,
+        "mtdActual": 140,
+        "mtdBudget": 6695.253514045557,
+        "mtdLY": 280,
+        "ytdActual": 12192.630000000001,
+        "ytdBudget": 62353.35247086367,
+        "ytdLY": 14303.099999999999
+      },
+      {
+        "name": "EEG Technician",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 66.67
+      },
+      {
+        "name": "Endocrinology",
+        "today": 4354.08,
+        "mtdActual": 285193.32000000007,
+        "mtdBudget": 304820.34435263695,
+        "mtdLY": 312532.38999999996,
+        "ytdActual": 2294489.7499999995,
+        "ytdBudget": 2838812.650161386,
+        "ytdLY": 2112837.7700000005
+      },
+      {
+        "name": "ENT",
+        "today": 14191.890000000001,
+        "mtdActual": 330135,
+        "mtdBudget": 333389.7155547663,
+        "mtdLY": 287238.82,
+        "ytdActual": 2576319.900000001,
+        "ytdBudget": 3104881.152078489,
+        "ytdLY": 2933242.1200000006
+      },
+      {
+        "name": "Family Medicine",
+        "today": 30395.730000000003,
+        "mtdActual": 817150.6,
+        "mtdBudget": 909859.9149194947,
+        "mtdLY": 798458.5400000002,
+        "ytdActual": 7057807.360000003,
+        "ytdBudget": 8473587.423548494,
+        "ytdLY": 6115523.120000001
+      },
+      {
+        "name": "Gastroenterology",
+        "today": 6862.199999999999,
+        "mtdActual": 244415.53,
+        "mtdBudget": 232046.67886107412,
+        "mtdLY": 241877.11000000002,
+        "ytdActual": 1870770.1599999995,
+        "ytdBudget": 2161066.5415976364,
+        "ytdLY": 1753380.5300000003
+      },
+      {
+        "name": "General Practice",
+        "today": 19776.789999999997,
+        "mtdActual": 767996.21,
+        "mtdBudget": 902530.2660418281,
+        "mtdLY": 955928.0899999999,
+        "ytdActual": 5791889.169999993,
+        "ytdBudget": 8405325.903801996,
+        "ytdLY": 9442547.88
+      },
+      {
+        "name": "General Surgery",
+        "today": 2322.3500000000004,
+        "mtdActual": 114605.56999999999,
+        "mtdBudget": 122225.22883580383,
+        "mtdLY": 125849.44,
+        "ytdActual": 945205.4100000005,
+        "ytdBudget": 1138291.8896861637,
+        "ytdLY": 1062180.5000000002
+      },
+      {
+        "name": "Internal Medicine",
+        "today": 37786.03,
+        "mtdActual": 1124269.2300000004,
+        "mtdBudget": 976966.9579737353,
+        "mtdLY": 838958.2900000002,
+        "ytdActual": 8664529.350000007,
+        "ytdBudget": 9098559.890992833,
+        "ytdLY": 6843067.150000001
+      },
+      {
+        "name": "Neuro Surgery",
+        "today": 578.13,
+        "mtdActual": 18930.550000000003,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 107853.91,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Neurology",
+        "today": 1749.3799999999997,
+        "mtdActual": 121220.63999999997,
+        "mtdBudget": 70595.68394532567,
+        "mtdLY": 133655.83000000002,
+        "ytdActual": 734599.0000000008,
+        "ytdBudget": 657462.4179249019,
+        "ytdLY": 1225753.2100000004
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "today": 49444.78,
+        "mtdActual": 1343129.74,
+        "mtdBudget": 1289276.2310612896,
+        "mtdLY": 1183832.99,
+        "ytdActual": 10492509.640000004,
+        "ytdBudget": 12007117.445071284,
+        "ytdLY": 9610002.16
+      },
+      {
+        "name": "Opthalmology",
+        "today": 6042.82,
+        "mtdActual": 189288.65,
+        "mtdBudget": 114902.57083786932,
+        "mtdLY": 141969.22999999998,
+        "ytdActual": 1087750.5600000005,
+        "ytdBudget": 1070095.4764792642,
+        "ytdLY": 1007341.9200000002
+      },
+      {
+        "name": "Orthopaedics",
+        "today": 18610.12,
+        "mtdActual": 652680.9099999999,
+        "mtdBudget": 629858.2238026898,
+        "mtdLY": 588908.7,
+        "ytdActual": 5491501.980000004,
+        "ytdBudget": 5865912.583153309,
+        "ytdLY": 6017958.2700000005
+      },
+      {
+        "name": "Paediatrics",
+        "today": 20034.43,
+        "mtdActual": 446836.38,
+        "mtdBudget": 931208.4721726913,
+        "mtdLY": 465532.31000000006,
+        "ytdActual": 4637568.820000001,
+        "ytdBudget": 8672407.992830962,
+        "ytdLY": 6206160.9799999995
+      },
+      {
+        "name": "Physiotherapy",
+        "today": 21721.589999999997,
+        "mtdActual": 695559.3500000003,
+        "mtdBudget": 514270.7071224834,
+        "mtdLY": 582119.1200000001,
+        "ytdActual": 5422301.649999994,
+        "ytdBudget": 4789438.159343509,
+        "ytdLY": 4748640.110000001
+      },
+      {
+        "name": "Plastic Surgeon",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 234.09540000000013,
+        "mtdLY": 0,
+        "ytdActual": 700.6,
+        "ytdBudget": 2180.146421249988,
+        "ytdLY": 18780.989999999998
+      },
+      {
+        "name": "Psychiatry",
+        "today": 1000,
+        "mtdActual": 18956.33,
+        "mtdBudget": 11729.902598857147,
+        "mtdLY": 8029.360000000001,
+        "ytdActual": 106957.98000000007,
+        "ytdBudget": 109241.3826692424,
+        "ytdLY": 23316.640000000003
+      },
+      {
+        "name": "Pulmonology",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Registered Nurse",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Urology",
+        "today": 12785.359999999999,
+        "mtdActual": 200421.46,
+        "mtdBudget": 360886.61544671335,
+        "mtdLY": 202395.65,
+        "ytdActual": 1770014.0000000005,
+        "ytdBudget": 3360961.6555608204,
+        "ytdLY": 1483335.73
+      },
+      {
+        "name": "Vascular Surgery",
+        "today": 0,
+        "mtdActual": 17694.58,
+        "mtdBudget": 12100.714377378,
+        "mtdLY": 13895.15,
+        "ytdActual": 156170.1,
+        "ytdBudget": 112694.77804522809,
+        "ytdLY": 93668.08000000003
+      },
+      {
+        "name": "Nursing Care",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 1323.76,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Hair Transplant",
+        "today": 56172.25,
+        "mtdActual": 134157.09,
+        "mtdBudget": 167867.97997671532,
+        "mtdLY": 140697.63,
+        "ytdActual": 1036720.8099999997,
+        "ytdBudget": 1563365.9430672296,
+        "ytdLY": 382159.68000000005
+      }
+    ],
+    "ip": {
+      "mtdActual": 1133126.31,
+      "mtdLY": 1085989.44,
+      "mtdBudget": 0,
+      "volume": 143,
+      "volumeLY": 154,
+      "ytdActual": 0,
+      "ytdLY": 0
+    },
+    "ipSpecs": [
+      {
+        "name": "Urology",
+        "mtdActual": 102618.05000000002,
+        "mtdLY": 224199.58,
+        "mtdBudget": 193606.40782999992,
+        "mtdVolume": 11,
+        "mtdVolLY": 24
+      },
+      {
+        "name": "Gastroenterology",
+        "mtdActual": 169911.38000000003,
+        "mtdLY": 153529.44,
+        "mtdBudget": 166934.51729925282,
+        "mtdVolume": 30,
+        "mtdVolLY": 28
+      },
+      {
+        "name": "General Surgeon",
+        "mtdActual": 201481.21,
+        "mtdLY": 202775.95999999993,
+        "mtdBudget": 282730.8435626466,
+        "mtdVolume": 28,
+        "mtdVolLY": 38
+      },
+      {
+        "name": "Orthopaedics",
+        "mtdActual": 94560.55,
+        "mtdLY": 98878.2,
+        "mtdBudget": 161834.73771734347,
+        "mtdVolume": 15,
+        "mtdVolLY": 14
+      },
+      {
+        "name": "Opthalmology",
+        "mtdActual": 133220.94999999998,
+        "mtdLY": 102979.49999999999,
+        "mtdBudget": 76783.72929034015,
+        "mtdVolume": 17,
+        "mtdVolLY": 15
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "mtdActual": 92831.19,
+        "mtdLY": 123233.8,
+        "mtdBudget": 260213.53397727205,
+        "mtdVolume": 15,
+        "mtdVolLY": 20
+      },
+      {
+        "name": "ENT",
+        "mtdActual": 170944.9,
+        "mtdLY": 125436.66999999998,
+        "mtdBudget": 109175.30784177342,
+        "mtdVolume": 16,
+        "mtdVolLY": 11
+      },
+      {
+        "name": "Vascular Surgeon",
+        "mtdActual": 129537.70999999999,
+        "mtdLY": 54956.28999999999,
+        "mtdBudget": 68932.14239999998,
+        "mtdVolume": 9,
+        "mtdVolLY": 4
+      },
+      {
+        "name": "Neuro Surgery",
+        "mtdActual": 38020.369999999995,
+        "mtdLY": 0,
+        "mtdBudget": 0,
+        "mtdVolume": 2,
+        "mtdVolLY": 0
+      }
+    ],
+    "summary": "Revenue AED 15.0M (+6.7% vs LY). DSU led with AED 4.4M."
+  },
+  {
+    "month": "Jul 2026",
+    "monthKey": "Jul-2026",
+    "revenue": 15365607,
+    "lyRevenue": 14615106,
+    "budget": 15452112,
+    "opRevenue": 9271513.99,
+    "opLY": 8818666.090000002,
+    "ipRevenue": 1207940.8900000001,
+    "ipLY": 1021843.27,
+    "ipCases": 151,
+    "days": 31,
+    "topClinic": "DSU",
+    "topClinicRev": 4375376,
+    "dsr": {
+      "todayRev": 460981,
+      "mtdActual": 15365607,
+      "mtdLY": 14615106,
+      "ytdActual": 103317573,
+      "ytdLY": 105572844,
+      "ytdBudget": 119054774,
+      "opMtdVolume": 31414,
+      "daysElapsed": 31
+    },
+    "clinics": [
+      {
+        "loc": "DSU",
+        "mtd": 4375376,
+        "mtdLY": 3851939,
+        "ytd": 28193124,
+        "ytdLY": 24562829,
+        "vol": 5703,
+        "volLY": 6197
+      },
+      {
+        "loc": "Silicon",
+        "mtd": 1976010,
+        "mtdLY": 1767835,
+        "ytd": 13434436,
+        "ytdLY": 13795841,
+        "vol": 4628,
+        "volLY": 5127
+      },
+      {
+        "loc": "Qusais",
+        "mtd": 1694713,
+        "mtdLY": 1905859,
+        "ytd": 12352776,
+        "ytdLY": 14344593,
+        "vol": 3369,
+        "volLY": 4772
+      },
+      {
+        "loc": "DG",
+        "mtd": 1113988,
+        "mtdLY": 1507969,
+        "ytd": 7744569,
+        "ytdLY": 9560800,
+        "vol": 3012,
+        "volLY": 5023
+      },
+      {
+        "loc": "Intl City",
+        "mtd": 981759,
+        "mtdLY": 941125,
+        "ytd": 6843313,
+        "ytdLY": 7189560,
+        "vol": 0,
+        "volLY": 0
+      },
+      {
+        "loc": "Karama",
+        "mtd": 858869,
+        "mtdLY": 783174,
+        "ytd": 4911626,
+        "ytdLY": 5126407,
+        "vol": 2196,
+        "volLY": 2554
+      },
+      {
+        "loc": "Warqa",
+        "mtd": 835868,
+        "mtdLY": 706848,
+        "ytd": 6113492,
+        "ytdLY": 5488844,
+        "vol": 1719,
+        "volLY": 2396
+      },
+      {
+        "loc": "Nahda",
+        "mtd": 786391,
+        "mtdLY": 828663,
+        "ytd": 5907860,
+        "ytdLY": 6817563,
+        "vol": 1719,
+        "volLY": 2396
+      },
+      {
+        "loc": "Arabian",
+        "mtd": 699730,
+        "mtdLY": 313393,
+        "ytd": 4387157,
+        "ytdLY": 2839271,
+        "vol": 1199,
+        "volLY": 613
+      },
+      {
+        "loc": "Tecom",
+        "mtd": 649276,
+        "mtdLY": 882773,
+        "ytd": 4161346,
+        "ytdLY": 6333608,
+        "vol": 1680,
+        "volLY": 2950
+      },
+      {
+        "loc": "Fest Plaza",
+        "mtd": 624505,
+        "mtdLY": 721049,
+        "ytd": 4217363,
+        "ytdLY": 5259959,
+        "vol": 1099,
+        "volLY": 1561
+      },
+      {
+        "loc": "JVC",
+        "mtd": 299263,
+        "mtdLY": 0,
+        "ytd": 2072656,
+        "ytdLY": 0,
+        "vol": 802,
+        "volLY": 0
+      },
+      {
+        "loc": "Stationed",
+        "mtd": 72602,
+        "mtdLY": 230004,
+        "ytd": 552653,
+        "ytdLY": 971368,
+        "vol": 590,
+        "volLY": 1627
+      },
+      {
+        "loc": "Staff DIP",
+        "mtd": 37362,
+        "mtdLY": 40184,
+        "ytd": 226346,
+        "ytdLY": 183438,
+        "vol": 865,
+        "volLY": 1203
+      },
+      {
+        "loc": "Staff DFC",
+        "mtd": 0,
+        "mtdLY": 0,
+        "ytd": 0,
+        "ytdLY": 1063543,
+        "vol": 865,
+        "volLY": 1203
+      }
+    ],
+    "daily": [
+      {
+        "day": 1,
+        "total": 292939,
+        "volume": 1035,
+        "label": "Wed 1",
+        "fullLabel": "Wed, Jul 1"
+      },
+      {
+        "day": 2,
+        "total": 353577,
+        "volume": 1114,
+        "label": "Thu 2",
+        "fullLabel": "Thu, Jul 2"
+      },
+      {
+        "day": 3,
+        "total": 308747,
+        "volume": 977,
+        "label": "Fri 3",
+        "fullLabel": "Fri, Jul 3"
+      },
+      {
+        "day": 4,
+        "total": 417541,
+        "volume": 1268,
+        "label": "Sat 4",
+        "fullLabel": "Sat, Jul 4"
+      },
+      {
+        "day": 5,
+        "total": 282903,
+        "volume": 898,
+        "label": "Sun 5",
+        "fullLabel": "Sun, Jul 5"
+      },
+      {
+        "day": 6,
+        "total": 353377,
+        "volume": 1300,
+        "label": "Mon 6",
+        "fullLabel": "Mon, Jul 6"
+      },
+      {
+        "day": 7,
+        "total": 321839,
+        "volume": 1144,
+        "label": "Tue 7",
+        "fullLabel": "Tue, Jul 7"
+      },
+      {
+        "day": 8,
+        "total": 272265,
+        "volume": 961,
+        "label": "Wed 8",
+        "fullLabel": "Wed, Jul 8"
+      },
+      {
+        "day": 9,
+        "total": 315624,
+        "volume": 1149,
+        "label": "Thu 9",
+        "fullLabel": "Thu, Jul 9"
+      },
+      {
+        "day": 10,
+        "total": 287054,
+        "volume": 961,
+        "label": "Fri 10",
+        "fullLabel": "Fri, Jul 10"
+      },
+      {
+        "day": 11,
+        "total": 411308,
+        "volume": 1265,
+        "label": "Sat 11",
+        "fullLabel": "Sat, Jul 11"
+      },
+      {
+        "day": 12,
+        "total": 260738,
+        "volume": 824,
+        "label": "Sun 12",
+        "fullLabel": "Sun, Jul 12"
+      },
+      {
+        "day": 13,
+        "total": 308921,
+        "volume": 1116,
+        "label": "Mon 13",
+        "fullLabel": "Mon, Jul 13"
+      },
+      {
+        "day": 14,
+        "total": 280825,
+        "volume": 1163,
+        "label": "Tue 14",
+        "fullLabel": "Tue, Jul 14"
+      },
+      {
+        "day": 15,
+        "total": 240148,
+        "volume": 1041,
+        "label": "Wed 15",
+        "fullLabel": "Wed, Jul 15"
+      },
+      {
+        "day": 16,
+        "total": 282269,
+        "volume": 1010,
+        "label": "Thu 16",
+        "fullLabel": "Thu, Jul 16"
+      },
+      {
+        "day": 17,
+        "total": 254157,
+        "volume": 905,
+        "label": "Fri 17",
+        "fullLabel": "Fri, Jul 17"
+      },
+      {
+        "day": 18,
+        "total": 427606,
+        "volume": 1201,
+        "label": "Sat 18",
+        "fullLabel": "Sat, Jul 18"
+      },
+      {
+        "day": 19,
+        "total": 274121,
+        "volume": 795,
+        "label": "Sun 19",
+        "fullLabel": "Sun, Jul 19"
+      },
+      {
+        "day": 20,
+        "total": 302264,
+        "volume": 1037,
+        "label": "Mon 20",
+        "fullLabel": "Mon, Jul 20"
+      },
+      {
+        "day": 21,
+        "total": 281312,
+        "volume": 953,
+        "label": "Tue 21",
+        "fullLabel": "Tue, Jul 21"
+      },
+      {
+        "day": 22,
+        "total": 301033,
+        "volume": 918,
+        "label": "Wed 22",
+        "fullLabel": "Wed, Jul 22"
+      },
+      {
+        "day": 23,
+        "total": 249162,
+        "volume": 929,
+        "label": "Thu 23",
+        "fullLabel": "Thu, Jul 23"
+      },
+      {
+        "day": 24,
+        "total": 239993,
+        "volume": 834,
+        "label": "Fri 24",
+        "fullLabel": "Fri, Jul 24"
+      },
+      {
+        "day": 25,
+        "total": 346428,
+        "volume": 1104,
+        "label": "Sat 25",
+        "fullLabel": "Sat, Jul 25"
+      },
+      {
+        "day": 26,
+        "total": 217261,
+        "volume": 730,
+        "label": "Sun 26",
+        "fullLabel": "Sun, Jul 26"
+      },
+      {
+        "day": 27,
+        "total": 334084,
+        "volume": 1082,
+        "label": "Mon 27",
+        "fullLabel": "Mon, Jul 27"
+      },
+      {
+        "day": 28,
+        "total": 267789,
+        "volume": 947,
+        "label": "Tue 28",
+        "fullLabel": "Tue, Jul 28"
+      },
+      {
+        "day": 29,
+        "total": 278509,
+        "volume": 965,
+        "label": "Wed 29",
+        "fullLabel": "Wed, Jul 29"
+      },
+      {
+        "day": 30,
+        "total": 271113,
+        "volume": 865,
+        "label": "Thu 30",
+        "fullLabel": "Thu, Jul 30"
+      },
+      {
+        "day": 31,
+        "total": 255224,
+        "volume": 899,
+        "label": "Fri 31",
+        "fullLabel": "Fri, Jul 31"
+      }
+    ],
+    "specialties": [
+      {
+        "name": "Anesthesiology",
+        "today": 181.5,
+        "mtdActual": 13214.970000000003,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 96992.77,
+        "ytdBudget": 0,
+        "ytdLY": 200.01000000000008
+      },
+      {
+        "name": "Cardiology",
+        "today": 12253.259999999998,
+        "mtdActual": 572796.09,
+        "mtdBudget": 500881.6113722098,
+        "mtdLY": 518171.02,
+        "ytdActual": 3114768.83,
+        "ytdBudget": 4163862.986356119,
+        "ytdLY": 2747122.69
+      },
+      {
+        "name": "Dental",
+        "today": 22288.519999999997,
+        "mtdActual": 750286.0699999998,
+        "mtdBudget": 541378.6579492707,
+        "mtdLY": 591677.5800000001,
+        "ytdActual": 4662223.330000004,
+        "ytdBudget": 4500517.695713492,
+        "ytdLY": 3819587.360000001
+      },
+      {
+        "name": "Dermatology",
+        "today": 5658.81,
+        "mtdActual": 362016.2100000001,
+        "mtdBudget": 389984.63127511804,
+        "mtdLY": 364316.76,
+        "ytdActual": 2583350.15,
+        "ytdBudget": 3241968.8296512635,
+        "ytdLY": 2979887.199999999
+      },
+      {
+        "name": "Dietician",
+        "today": 160,
+        "mtdActual": 1852.62,
+        "mtdBudget": 6695.253514045538,
+        "mtdLY": 3420,
+        "ytdActual": 12052.630000000001,
+        "ytdBudget": 55658.09895681807,
+        "ytdLY": 14023.099999999999
+      },
+      {
+        "name": "EEG Technician",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 66.67
+      },
+      {
+        "name": "Endocrinology",
+        "today": 7165.639999999999,
+        "mtdActual": 310493.61,
+        "mtdBudget": 304820.34435263625,
+        "mtdLY": 222659.68,
+        "ytdActual": 2009296.4300000004,
+        "ytdBudget": 2533992.305808749,
+        "ytdLY": 1800305.3800000008
+      },
+      {
+        "name": "ENT",
+        "today": 8415.97,
+        "mtdActual": 266945.17999999993,
+        "mtdBudget": 333389.7155547655,
+        "mtdLY": 349690.04,
+        "ytdActual": 2246184.900000001,
+        "ytdBudget": 2771491.436523724,
+        "ytdLY": 2646003.3000000003
+      },
+      {
+        "name": "Family Medicine",
+        "today": 19637.42,
+        "mtdActual": 1010786.2700000001,
+        "mtdBudget": 909859.9149194923,
+        "mtdLY": 797306.2999999999,
+        "ytdActual": 6240656.760000001,
+        "ytdBudget": 7563727.508628998,
+        "ytdLY": 5317064.58
+      },
+      {
+        "name": "Gastroenterology",
+        "today": 3872.88,
+        "mtdActual": 218780.23,
+        "mtdBudget": 232046.6788610735,
+        "mtdLY": 246297.29,
+        "ytdActual": 1626354.6299999994,
+        "ytdBudget": 1929019.8627365637,
+        "ytdLY": 1511503.4200000002
+      },
+      {
+        "name": "General Practice",
+        "today": 24059.479999999996,
+        "mtdActual": 737502.08,
+        "mtdBudget": 902530.2660418256,
+        "mtdLY": 1056836.0400000003,
+        "ytdActual": 5023892.959999997,
+        "ytdBudget": 7502795.637760167,
+        "ytdLY": 8486619.79
+      },
+      {
+        "name": "General Surgery",
+        "today": 2270.91,
+        "mtdActual": 99135.36,
+        "mtdBudget": 122225.22883580351,
+        "mtdLY": 132891.28,
+        "ytdActual": 830599.8400000003,
+        "ytdBudget": 1016066.6608503601,
+        "ytdLY": 936331.0600000004
+      },
+      {
+        "name": "Internal Medicine",
+        "today": 36846.28999999999,
+        "mtdActual": 1084644.02,
+        "mtdBudget": 976966.9579737327,
+        "mtdLY": 805843.5800000001,
+        "ytdActual": 7540260.120000005,
+        "ytdBudget": 8121592.933019102,
+        "ytdLY": 6004108.859999999
+      },
+      {
+        "name": "Neuro Surgery",
+        "today": 1982.74,
+        "mtdActual": 15992.060000000001,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 88923.36,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Neurology",
+        "today": 998.7499999999998,
+        "mtdActual": 109962.25999999997,
+        "mtdBudget": 70595.6839453255,
+        "mtdLY": 147076.65000000002,
+        "ytdActual": 613378.3600000003,
+        "ytdBudget": 586866.7339795755,
+        "ytdLY": 1092097.38
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "today": 37623.14000000001,
+        "mtdActual": 1314740.8599999996,
+        "mtdBudget": 1289276.231061286,
+        "mtdLY": 1251533.17,
+        "ytdActual": 9149379.9,
+        "ytdBudget": 10717841.214009998,
+        "ytdLY": 8426169.17
+      },
+      {
+        "name": "Opthalmology",
+        "today": 6732.129999999999,
+        "mtdActual": 140627.55000000002,
+        "mtdBudget": 114902.57083786905,
+        "mtdLY": 127177.77000000002,
+        "ytdActual": 898461.9100000008,
+        "ytdBudget": 955192.9056413947,
+        "ytdLY": 865372.69
+      },
+      {
+        "name": "Orthopaedics",
+        "today": 14939.66,
+        "mtdActual": 640987.8399999997,
+        "mtdBudget": 629858.2238026882,
+        "mtdLY": 729348.94,
+        "ytdActual": 4838821.070000003,
+        "ytdBudget": 5236054.359350618,
+        "ytdLY": 5429049.570000001
+      },
+      {
+        "name": "Paediatrics",
+        "today": 7991.94,
+        "mtdActual": 402942.5800000001,
+        "mtdBudget": 931208.4721726889,
+        "mtdLY": 506026.70999999996,
+        "ytdActual": 4190732.44,
+        "ytdBudget": 7741199.52065827,
+        "ytdLY": 5740628.67
+      },
+      {
+        "name": "Physiotherapy",
+        "today": 24538.73,
+        "mtdActual": 783432.6000000003,
+        "mtdBudget": 514270.7071224822,
+        "mtdLY": 605791.8300000001,
+        "ytdActual": 4726742.3,
+        "ytdBudget": 4275167.452221027,
+        "ytdLY": 4166520.9900000007
+      },
+      {
+        "name": "Plastic Surgeon",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 234.09539999999944,
+        "mtdLY": 0,
+        "ytdActual": 700.6,
+        "ytdBudget": 1946.0510212499892,
+        "ytdLY": 18780.989999999998
+      },
+      {
+        "name": "Psychiatry",
+        "today": 303.05,
+        "mtdActual": 5190.3,
+        "mtdBudget": 11729.902598857116,
+        "mtdLY": 7994.25,
+        "ytdActual": 88001.65000000007,
+        "ytdBudget": 97511.48007038518,
+        "ytdLY": 15287.279999999999
+      },
+      {
+        "name": "Pulmonology",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Registered Nurse",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Urology",
+        "today": 4311.25,
+        "mtdActual": 248070.83000000002,
+        "mtdBudget": 360886.61544671253,
+        "mtdLY": 217357.56999999998,
+        "ytdActual": 1569592.5400000003,
+        "ytdBudget": 3000075.040114106,
+        "ytdLY": 1280940.0800000003
+      },
+      {
+        "name": "Vascular Surgery",
+        "today": 849.1,
+        "mtdActual": 31249.98999999999,
+        "mtdBudget": 12100.71437737797,
+        "mtdLY": 22876.96,
+        "ytdActual": 138475.52000000002,
+        "ytdBudget": 100594.0636678501,
+        "ytdLY": 79772.93000000001
+      },
+      {
+        "name": "Nursing Care",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 1323.76,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Hair Transplant",
+        "today": 12142.86,
+        "mtdActual": 149864.40999999997,
+        "mtdBudget": 167867.97997671488,
+        "mtdLY": 114372.67,
+        "ytdActual": 902563.7199999999,
+        "ytdBudget": 1395497.963090515,
+        "ytdLY": 241462.05000000002
+      }
+    ],
+    "ip": {
+      "mtdActual": 1207940.8900000001,
+      "mtdLY": 1021843.27,
+      "mtdBudget": 0,
+      "volume": 151,
+      "volumeLY": 158,
+      "ytdActual": 0,
+      "ytdLY": 0
+    },
+    "ipSpecs": [
+      {
+        "name": "Urology",
+        "mtdActual": 253398.76,
+        "mtdLY": 198426.83999999997,
+        "mtdBudget": 217807.20880874945,
+        "mtdVolume": 28,
+        "mtdVolLY": 18
+      },
+      {
+        "name": "Gastroenterology",
+        "mtdActual": 79845.45,
+        "mtdLY": 151793.71000000002,
+        "mtdBudget": 187801.33196165884,
+        "mtdVolume": 15,
+        "mtdVolLY": 35
+      },
+      {
+        "name": "General Surgeon",
+        "mtdActual": 121851.61000000002,
+        "mtdLY": 134805.5,
+        "mtdBudget": 318072.19900797657,
+        "mtdVolume": 19,
+        "mtdVolLY": 29
+      },
+      {
+        "name": "Orthopaedics",
+        "mtdActual": 97642.71,
+        "mtdLY": 98535.23999999999,
+        "mtdBudget": 182064.0799320109,
+        "mtdVolume": 20,
+        "mtdVolLY": 16
+      },
+      {
+        "name": "Opthalmology",
+        "mtdActual": 62199.950000000004,
+        "mtdLY": 67197.39000000001,
+        "mtdBudget": 86381.69545163242,
+        "mtdVolume": 8,
+        "mtdVolLY": 9
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "mtdActual": 138035.13,
+        "mtdLY": 191182.98999999996,
+        "mtdBudget": 292740.22572443046,
+        "mtdVolume": 25,
+        "mtdVolLY": 34
+      },
+      {
+        "name": "ENT",
+        "mtdActual": 165487.52000000002,
+        "mtdLY": 59343.34,
+        "mtdBudget": 122822.22132199477,
+        "mtdVolume": 18,
+        "mtdVolLY": 8
+      },
+      {
+        "name": "Vascular Surgeon",
+        "mtdActual": 237493.65000000002,
+        "mtdLY": 120558.26000000001,
+        "mtdBudget": 77548.66019999978,
+        "mtdVolume": 15,
+        "mtdVolLY": 9
+      },
+      {
+        "name": "Neuro Surgery",
+        "mtdActual": 51986.11,
+        "mtdLY": 0,
+        "mtdBudget": 0,
+        "mtdVolume": 3,
+        "mtdVolLY": 0
+      }
+    ],
+    "summary": "Revenue AED 15.4M (+5.1% vs LY). DSU led with AED 4.4M."
+  },
+  {
+    "month": "Jun 2026",
+    "monthKey": "Jun-2026",
+    "revenue": 16314811,
+    "lyRevenue": 14626376,
+    "budget": 18907170,
+    "opRevenue": 10079528.65,
+    "opLY": 9036389.129999999,
+    "ipRevenue": 1139932.3199999998,
+    "ipLY": 1016958.1099999999,
+    "ipCases": 150,
+    "days": 30,
+    "topClinic": "DSU",
+    "topClinicRev": 4293199,
+    "dsr": {
+      "todayRev": 571581,
+      "mtdActual": 16314811,
+      "mtdLY": 14626376,
+      "ytdActual": 87951966,
+      "ytdLY": 90279300,
+      "ytdBudget": 104557275,
+      "opMtdVolume": 34218,
+      "daysElapsed": 30
+    },
+    "clinics": [
+      {
+        "loc": "DSU",
+        "mtd": 4293199,
+        "mtdLY": 3671162,
+        "ytd": 23817748,
+        "ytdLY": 20658108,
+        "vol": 5572,
+        "volLY": 6108
+      },
+      {
+        "loc": "Silicon",
+        "mtd": 2128924,
+        "mtdLY": 1928477,
+        "ytd": 11458427,
+        "ytdLY": 11978520,
+        "vol": 5148,
+        "volLY": 5604
+      },
+      {
+        "loc": "Qusais",
+        "mtd": 2015826,
+        "mtdLY": 1983862,
+        "ytd": 10658063,
+        "ytdLY": 12378475,
+        "vol": 4075,
+        "volLY": 5176
+      },
+      {
+        "loc": "DG",
+        "mtd": 1171072,
+        "mtdLY": 1382882,
+        "ytd": 6630581,
+        "ytdLY": 8018907,
+        "vol": 3195,
+        "volLY": 5048
+      },
+      {
+        "loc": "Intl City",
+        "mtd": 1089249,
+        "mtdLY": 1091452,
+        "ytd": 5861554,
+        "ytdLY": 6227671,
+        "vol": 0,
+        "volLY": 0
+      },
+      {
+        "loc": "Warqa",
+        "mtd": 963315,
+        "mtdLY": 775463,
+        "ytd": 5277624,
+        "ytdLY": 4756700,
+        "vol": 2148,
+        "volLY": 2684
+      },
+      {
+        "loc": "Nahda",
+        "mtd": 886620,
+        "mtdLY": 898089,
+        "ytd": 5121469,
+        "ytdLY": 5967743,
+        "vol": 2148,
+        "volLY": 2684
+      },
+      {
+        "loc": "Arabian",
+        "mtd": 763178,
+        "mtdLY": 370849,
+        "ytd": 3687428,
+        "ytdLY": 2515989,
+        "vol": 1331,
+        "volLY": 675
+      },
+      {
+        "loc": "Karama",
+        "mtd": 730061,
+        "mtdLY": 724387,
+        "ytd": 4052757,
+        "ytdLY": 4329055,
+        "vol": 2095,
+        "volLY": 2368
+      },
+      {
+        "loc": "Tecom",
+        "mtd": 705882,
+        "mtdLY": 794168,
+        "ytd": 3512071,
+        "ytdLY": 5428951,
+        "vol": 1715,
+        "volLY": 2789
+      },
+      {
+        "loc": "Fest Plaza",
+        "mtd": 605759,
+        "mtdLY": 707752,
+        "ytd": 3592858,
+        "ytdLY": 4521618,
+        "vol": 1254,
+        "volLY": 1703
+      },
+      {
+        "loc": "JVC",
+        "mtd": 452137,
+        "mtdLY": 0,
+        "ytd": 1773393,
+        "ytdLY": 0,
+        "vol": 1032,
+        "volLY": 0
+      },
+      {
+        "loc": "Stationed",
+        "mtd": 79390,
+        "mtdLY": 164107,
+        "ytd": 480050,
+        "ytdLY": 736493,
+        "vol": 555,
+        "volLY": 1178
+      },
+      {
+        "loc": "Staff DIP",
+        "mtd": 27550,
+        "mtdLY": 23634,
+        "ytd": 188984,
+        "ytdLY": 142850,
+        "vol": 787,
+        "volLY": 740
+      },
+      {
+        "loc": "Staff DFC",
+        "mtd": 0,
+        "mtdLY": -795,
+        "ytd": 0,
+        "ytdLY": 1048792,
+        "vol": 787,
+        "volLY": 740
+      }
+    ],
+    "daily": [
+      {
+        "day": 1,
+        "total": 310908,
+        "volume": 1118,
+        "label": "Mon 1",
+        "fullLabel": "Mon, Jun 1"
+      },
+      {
+        "day": 2,
+        "total": 338017,
+        "volume": 1226,
+        "label": "Tue 2",
+        "fullLabel": "Tue, Jun 2"
+      },
+      {
+        "day": 3,
+        "total": 291876,
+        "volume": 983,
+        "label": "Wed 3",
+        "fullLabel": "Wed, Jun 3"
+      },
+      {
+        "day": 4,
+        "total": 320441,
+        "volume": 1133,
+        "label": "Thu 4",
+        "fullLabel": "Thu, Jun 4"
+      },
+      {
+        "day": 5,
+        "total": 310396,
+        "volume": 1049,
+        "label": "Fri 5",
+        "fullLabel": "Fri, Jun 5"
+      },
+      {
+        "day": 6,
+        "total": 436070,
+        "volume": 1511,
+        "label": "Sat 6",
+        "fullLabel": "Sat, Jun 6"
+      },
+      {
+        "day": 7,
+        "total": 283135,
+        "volume": 891,
+        "label": "Sun 7",
+        "fullLabel": "Sun, Jun 7"
+      },
+      {
+        "day": 8,
+        "total": 349019,
+        "volume": 1237,
+        "label": "Mon 8",
+        "fullLabel": "Mon, Jun 8"
+      },
+      {
+        "day": 9,
+        "total": 357840,
+        "volume": 1187,
+        "label": "Tue 9",
+        "fullLabel": "Tue, Jun 9"
+      },
+      {
+        "day": 10,
+        "total": 287431,
+        "volume": 1087,
+        "label": "Wed 10",
+        "fullLabel": "Wed, Jun 10"
+      },
+      {
+        "day": 11,
+        "total": 294626,
+        "volume": 1131,
+        "label": "Thu 11",
+        "fullLabel": "Thu, Jun 11"
+      },
+      {
+        "day": 12,
+        "total": 309663,
+        "volume": 1107,
+        "label": "Fri 12",
+        "fullLabel": "Fri, Jun 12"
+      },
+      {
+        "day": 13,
+        "total": 459071,
+        "volume": 1463,
+        "label": "Sat 13",
+        "fullLabel": "Sat, Jun 13"
+      },
+      {
+        "day": 14,
+        "total": 249797,
+        "volume": 801,
+        "label": "Sun 14",
+        "fullLabel": "Sun, Jun 14"
+      },
+      {
+        "day": 15,
+        "total": 355272,
+        "volume": 1136,
+        "label": "Mon 15",
+        "fullLabel": "Mon, Jun 15"
+      },
+      {
+        "day": 16,
+        "total": 374586,
+        "volume": 1150,
+        "label": "Tue 16",
+        "fullLabel": "Tue, Jun 16"
+      },
+      {
+        "day": 17,
+        "total": 300242,
+        "volume": 1065,
+        "label": "Wed 17",
+        "fullLabel": "Wed, Jun 17"
+      },
+      {
+        "day": 18,
+        "total": 355240,
+        "volume": 1172,
+        "label": "Thu 18",
+        "fullLabel": "Thu, Jun 18"
+      },
+      {
+        "day": 19,
+        "total": 313130,
+        "volume": 1035,
+        "label": "Fri 19",
+        "fullLabel": "Fri, Jun 19"
+      },
+      {
+        "day": 20,
+        "total": 459246,
+        "volume": 1424,
+        "label": "Sat 20",
+        "fullLabel": "Sat, Jun 20"
+      },
+      {
+        "day": 21,
+        "total": 261758,
+        "volume": 896,
+        "label": "Sun 21",
+        "fullLabel": "Sun, Jun 21"
+      },
+      {
+        "day": 22,
+        "total": 362965,
+        "volume": 1242,
+        "label": "Mon 22",
+        "fullLabel": "Mon, Jun 22"
+      },
+      {
+        "day": 23,
+        "total": 346410,
+        "volume": 1184,
+        "label": "Tue 23",
+        "fullLabel": "Tue, Jun 23"
+      },
+      {
+        "day": 24,
+        "total": 277667,
+        "volume": 1044,
+        "label": "Wed 24",
+        "fullLabel": "Wed, Jun 24"
+      },
+      {
+        "day": 25,
+        "total": 319703,
+        "volume": 1092,
+        "label": "Thu 25",
+        "fullLabel": "Thu, Jun 25"
+      },
+      {
+        "day": 26,
+        "total": 289227,
+        "volume": 1040,
+        "label": "Fri 26",
+        "fullLabel": "Fri, Jun 26"
+      },
+      {
+        "day": 27,
+        "total": 439102,
+        "volume": 1385,
+        "label": "Sat 27",
+        "fullLabel": "Sat, Jun 27"
+      },
+      {
+        "day": 28,
+        "total": 323336,
+        "volume": 917,
+        "label": "Sun 28",
+        "fullLabel": "Sun, Jun 28"
+      },
+      {
+        "day": 29,
+        "total": 363265,
+        "volume": 1293,
+        "label": "Mon 29",
+        "fullLabel": "Mon, Jun 29"
+      },
+      {
+        "day": 30,
+        "total": 346928,
+        "volume": 1184,
+        "label": "Tue 30",
+        "fullLabel": "Tue, Jun 30"
+      }
+    ],
+    "specialties": [
+      {
+        "name": "Anesthesia",
+        "today": 391.5,
+        "mtdActual": 21468.529999999995,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 83777.8,
+        "ytdBudget": 0,
+        "ytdLY": 200.01000000000008
+      },
+      {
+        "name": "Cardiology",
+        "today": 12202.229999999998,
+        "mtdActual": 488962.81000000006,
+        "mtdBudget": 627524.9733384803,
+        "mtdLY": 425105.83999999997,
+        "ytdActual": 2541972.74,
+        "ytdBudget": 3662981.3749839095,
+        "ytdLY": 2228951.67
+      },
+      {
+        "name": "Dentist",
+        "today": 27877.6,
+        "mtdActual": 726620.5599999999,
+        "mtdBudget": 678261.3299875823,
+        "mtdLY": 581395.22,
+        "ytdActual": 3911937.2600000026,
+        "ytdBudget": 3959139.037764222,
+        "ytdLY": 3227909.7800000007
+      },
+      {
+        "name": "Dermatology",
+        "today": 14877.820000000002,
+        "mtdActual": 362615.57999999996,
+        "mtdBudget": 488588.69997820293,
+        "mtdLY": 430307.08,
+        "ytdActual": 2221333.9399999995,
+        "ytdBudget": 2851984.198376146,
+        "ytdLY": 2615570.4399999995
+      },
+      {
+        "name": "Dietician",
+        "today": 0,
+        "mtdActual": 1700,
+        "mtdBudget": 8388.087499130937,
+        "mtdLY": 3259.05,
+        "ytdActual": 10200.01,
+        "ytdBudget": 48962.84544277254,
+        "ytdLY": 10603.099999999999
+      },
+      {
+        "name": "EEG Technician",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 66.67
+      },
+      {
+        "name": "Endocrinology",
+        "today": 10469.509999999998,
+        "mtdActual": 301506.01,
+        "mtdBudget": 381891.39732816175,
+        "mtdLY": 284605.8300000001,
+        "ytdActual": 1698802.8200000005,
+        "ytdBudget": 2229171.9614561126,
+        "ytdLY": 1577645.7000000007
+      },
+      {
+        "name": "ENT",
+        "today": 11690.529999999999,
+        "mtdActual": 348204.08999999985,
+        "mtdBudget": 417684.274317193,
+        "mtdLY": 342630.93999999994,
+        "ytdActual": 1979239.7200000004,
+        "ytdBudget": 2438101.720968958,
+        "ytdLY": 2296313.26
+      },
+      {
+        "name": "Family Medicine",
+        "today": 19557.15,
+        "mtdActual": 890723.2899999999,
+        "mtdBudget": 1139909.722953117,
+        "mtdLY": 706478.0200000001,
+        "ytdActual": 5229870.490000002,
+        "ytdBudget": 6653867.593709505,
+        "ytdLY": 4519758.280000001
+      },
+      {
+        "name": "Gastroenterology",
+        "today": 5746.5199999999995,
+        "mtdActual": 251593.14,
+        "mtdBudget": 290717.57209583436,
+        "mtdLY": 242761.4,
+        "ytdActual": 1407574.3999999997,
+        "ytdBudget": 1696973.1838754897,
+        "ytdLY": 1265206.1300000001
+      },
+      {
+        "name": "General Practice",
+        "today": 25630.690000000002,
+        "mtdActual": 770530.4699999997,
+        "mtdBudget": 1130726.838989904,
+        "mtdLY": 1016782.9099999999,
+        "ytdActual": 4286390.88,
+        "ytdBudget": 6600265.371718342,
+        "ytdLY": 7429783.750000001
+      },
+      {
+        "name": "General Surgeon",
+        "today": 7389.35,
+        "mtdActual": 119600.41999999998,
+        "mtdBudget": 153128.7668084929,
+        "mtdLY": 134828.18,
+        "ytdActual": 731464.4800000003,
+        "ytdBudget": 893841.4320145566,
+        "ytdLY": 803439.7800000003
+      },
+      {
+        "name": "Internal Medicine",
+        "today": 63211.97000000001,
+        "mtdActual": 1310277.9400000002,
+        "mtdBudget": 1223984.1717795942,
+        "mtdLY": 863435.38,
+        "ytdActual": 6455616.100000004,
+        "ytdBudget": 7144625.975045373,
+        "ytdLY": 5198265.28
+      },
+      {
+        "name": "Neuro Surgery",
+        "today": -100,
+        "mtdActual": 22456.499999999996,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 72931.3,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Neurology",
+        "today": 3260.54,
+        "mtdActual": 93988.31999999998,
+        "mtdBudget": 88445.16085195633,
+        "mtdLY": 187155.92,
+        "ytdActual": 503416.0999999999,
+        "ytdBudget": 516271.0500342498,
+        "ytdLY": 945020.73
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "today": 55191.85999999999,
+        "mtdActual": 1536716.4200000002,
+        "mtdBudget": 1615258.0053921267,
+        "mtdLY": 1212836.0699999998,
+        "ytdActual": 7834639.040000006,
+        "ytdBudget": 9428564.982948711,
+        "ytdLY": 7174636
+      },
+      {
+        "name": "Opthalmology",
+        "today": 6071.85,
+        "mtdActual": 169036.05999999994,
+        "mtdBudget": 143954.6413053988,
+        "mtdLY": 145853.58000000002,
+        "ytdActual": 757834.3600000008,
+        "ytdBudget": 840290.3348035255,
+        "ytdLY": 738194.9199999999
+      },
+      {
+        "name": "Orthopaedics",
+        "today": 23749.4,
+        "mtdActual": 812987.1,
+        "mtdBudget": 789112.1497073472,
+        "mtdLY": 728895.19,
+        "ytdActual": 4197833.230000002,
+        "ytdBudget": 4606196.135547929,
+        "ytdLY": 4699700.630000001
+      },
+      {
+        "name": "Paediatrics",
+        "today": 17385.690000000002,
+        "mtdActual": 651924.1599999999,
+        "mtdBudget": 1166656.0688299907,
+        "mtdLY": 820447.5700000002,
+        "ytdActual": 3787789.860000001,
+        "ytdBudget": 6809991.048485582,
+        "ytdLY": 5234601.959999999
+      },
+      {
+        "name": "Physiotherapy",
+        "today": 28207.98,
+        "mtdActual": 808320.5900000002,
+        "mtdBudget": 644299.3802301568,
+        "mtdLY": 611416.5900000001,
+        "ytdActual": 3943309.700000003,
+        "ytdBudget": 3760896.7450985434,
+        "ytdLY": 3560729.160000001
+      },
+      {
+        "name": "Plastic Surgeon",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 293.28429374999996,
+        "mtdLY": 280,
+        "ytdActual": 700.6,
+        "ytdBudget": 1711.9556212499904,
+        "ytdLY": 18780.989999999998
+      },
+      {
+        "name": "Psychiatry",
+        "today": 0,
+        "mtdActual": 17763.839999999997,
+        "mtdBudget": 14695.7018355,
+        "mtdLY": 7078.53,
+        "ytdActual": 82811.35000000005,
+        "ytdBudget": 85781.57747152801,
+        "ytdLY": 7293.029999999999
+      },
+      {
+        "name": "Pulmonology",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Registered Nurse",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Urology",
+        "today": 11676.970000000001,
+        "mtdActual": 228056.89999999997,
+        "mtdBudget": 452133.51537500176,
+        "mtdLY": 185270.18,
+        "ytdActual": 1321521.71,
+        "ytdBudget": 2639188.4246673943,
+        "ytdLY": 1063582.51
+      },
+      {
+        "name": "Vascular Surgeon",
+        "today": 940.25,
+        "mtdActual": 27370.589999999997,
+        "mtdBudget": 15160.270001203693,
+        "mtdLY": 12242.01,
+        "ytdActual": 107225.53,
+        "ytdBudget": 88493.34929047214,
+        "ytdLY": 56895.97
+      },
+      {
+        "name": "Nursing Care",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 1323.76,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Hair Transplant",
+        "today": 0,
+        "mtdActual": 117105.32999999999,
+        "mtdBudget": 210311.87264128248,
+        "mtdLY": 93323.63999999998,
+        "ytdActual": 752699.3099999999,
+        "ytdBudget": 1227629.9831137997,
+        "ytdLY": 127089.37999999998
+      }
+    ],
+    "ip": {
+      "mtdActual": 1139932.3199999998,
+      "mtdLY": 1016958.1099999999,
+      "mtdBudget": 0,
+      "volume": 150,
+      "volumeLY": 166,
+      "ytdActual": 0,
+      "ytdLY": 0
+    },
+    "ipSpecs": [
+      {
+        "name": "Urology",
+        "mtdActual": 258277.85999999996,
+        "mtdLY": 150402.94,
+        "mtdBudget": 207906.88113562512,
+        "mtdVolume": 21,
+        "mtdVolLY": 17
+      },
+      {
+        "name": "Gastroenterology",
+        "mtdActual": 164373.72999999998,
+        "mtdLY": 264465.16,
+        "mtdBudget": 179264.90778158393,
+        "mtdVolume": 29,
+        "mtdVolLY": 50
+      },
+      {
+        "name": "General Surgeon",
+        "mtdActual": 132520.47000000003,
+        "mtdLY": 250427.58000000002,
+        "mtdBudget": 303614.3717803421,
+        "mtdVolume": 20,
+        "mtdVolLY": 44
+      },
+      {
+        "name": "Orthopaedics",
+        "mtdActual": 78658.1,
+        "mtdLY": 94565.71999999999,
+        "mtdBudget": 173788.43993510172,
+        "mtdVolume": 24,
+        "mtdVolLY": 18
+      },
+      {
+        "name": "Opthalmology",
+        "mtdActual": 119370.77999999998,
+        "mtdLY": 52334.61,
+        "mtdBudget": 82455.25474928577,
+        "mtdVolume": 15,
+        "mtdVolLY": 9
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "mtdActual": 136451.83,
+        "mtdLY": 92466.07,
+        "mtdBudget": 279433.8518278661,
+        "mtdVolume": 22,
+        "mtdVolLY": 16
+      },
+      {
+        "name": "ENT",
+        "mtdActual": 97314.72,
+        "mtdLY": 58120.05,
+        "mtdBudget": 117239.39308008617,
+        "mtdVolume": 8,
+        "mtdVolLY": 8
+      },
+      {
+        "name": "Vascular Surgeon",
+        "mtdActual": 130348.45,
+        "mtdLY": 54175.979999999996,
+        "mtdBudget": 74023.72109999998,
+        "mtdVolume": 8,
+        "mtdVolLY": 4
+      },
+      {
+        "name": "Neuro Surgery",
+        "mtdActual": 22616.38,
+        "mtdLY": 0,
+        "mtdBudget": 0,
+        "mtdVolume": 3,
+        "mtdVolLY": 0
+      }
+    ],
+    "summary": "Revenue AED 16.3M (+11.5% vs LY). DSU led with AED 4.3M."
+  },
+  {
+    "month": "May 2026",
+    "monthKey": "May-2026",
+    "revenue": 15471776,
+    "lyRevenue": 16869445,
+    "budget": 21882594,
+    "opRevenue": 9438826.799999999,
+    "opLY": 10291499.14,
+    "ipRevenue": 1048665.8199999998,
+    "ipLY": 1028689.8100000002,
+    "ipCases": 133,
+    "days": 31,
+    "topClinic": "DSU",
+    "topClinicRev": 4176026,
+    "dsr": {
+      "todayRev": 352533,
+      "mtdActual": 15471776,
+      "mtdLY": 16869445,
+      "ytdActual": 71637155,
+      "ytdLY": 74683811,
+      "ytdBudget": 86698913,
+      "opMtdVolume": 32155,
+      "daysElapsed": 31
+    },
+    "clinics": [
+      {
+        "loc": "DSU",
+        "mtd": 4176026,
+        "mtdLY": 4130548,
+        "ytd": 19524549,
+        "ytdLY": 16986945,
+        "vol": 5656,
+        "volLY": 6605
+      },
+      {
+        "loc": "Qusais",
+        "mtd": 1982949,
+        "mtdLY": 2431476,
+        "ytd": 8642238,
+        "ytdLY": 10394613,
+        "vol": 3902,
+        "volLY": 6196
+      },
+      {
+        "loc": "Silicon",
+        "mtd": 1966087,
+        "mtdLY": 2323950,
+        "ytd": 9329503,
+        "ytdLY": 10050043,
+        "vol": 4699,
+        "volLY": 6668
+      },
+      {
+        "loc": "DG",
+        "mtd": 1166798,
+        "mtdLY": 1471602,
+        "ytd": 5459509,
+        "ytdLY": 6636025,
+        "vol": 3147,
+        "volLY": 5249
+      },
+      {
+        "loc": "Warqa",
+        "mtd": 1001859,
+        "mtdLY": 888913,
+        "ytd": 4314308,
+        "ytdLY": 3981236,
+        "vol": 2218,
+        "volLY": 3416
+      },
+      {
+        "loc": "Intl City",
+        "mtd": 970728,
+        "mtdLY": 1156051,
+        "ytd": 4772304,
+        "ytdLY": 5136219,
+        "vol": 0,
+        "volLY": 0
+      },
+      {
+        "loc": "Nahda",
+        "mtd": 930726,
+        "mtdLY": 1162004,
+        "ytd": 4234850,
+        "ytdLY": 5069654,
+        "vol": 2218,
+        "volLY": 3416
+      },
+      {
+        "loc": "Arabian",
+        "mtd": 722130,
+        "mtdLY": 515756,
+        "ytd": 2924250,
+        "ytdLY": 2145140,
+        "vol": 1223,
+        "volLY": 942
+      },
+      {
+        "loc": "Karama",
+        "mtd": 663623,
+        "mtdLY": 829853,
+        "ytd": 3322697,
+        "ytdLY": 3604668,
+        "vol": 1923,
+        "volLY": 2654
+      },
+      {
+        "loc": "Fest Plaza",
+        "mtd": 624953,
+        "mtdLY": 918931,
+        "ytd": 2987099,
+        "ytdLY": 3813867,
+        "vol": 1092,
+        "volLY": 2048
+      },
+      {
+        "loc": "Tecom",
+        "mtd": 535991,
+        "mtdLY": 996824,
+        "ytd": 2806189,
+        "ytdLY": 4634783,
+        "vol": 1314,
+        "volLY": 3202
+      },
+      {
+        "loc": "JVC",
+        "mtd": 365370,
+        "mtdLY": 0,
+        "ytd": 1321256,
+        "ytdLY": 0,
+        "vol": 793,
+        "volLY": 0
+      },
+      {
+        "loc": "Stationed",
+        "mtd": 63913,
+        "mtdLY": 182314,
+        "ytd": 400660,
+        "ytdLY": 572386,
+        "vol": 448,
+        "volLY": 1402
+      },
+      {
+        "loc": "Staff DIP",
+        "mtd": 26684,
+        "mtdLY": 23339,
+        "ytd": 161433,
+        "ytdLY": 119216,
+        "vol": 720,
+        "volLY": 773
+      },
+      {
+        "loc": "Staff DFC",
+        "mtd": 0,
+        "mtdLY": -64,
+        "ytd": 0,
+        "ytdLY": 1049587,
+        "vol": 720,
+        "volLY": 773
+      }
+    ],
+    "daily": [
+      {
+        "day": 1,
+        "total": 294741,
+        "volume": 948,
+        "label": "Fri 1",
+        "fullLabel": "Fri, May 1"
+      },
+      {
+        "day": 2,
+        "total": 407754,
+        "volume": 1321,
+        "label": "Sat 2",
+        "fullLabel": "Sat, May 2"
+      },
+      {
+        "day": 3,
+        "total": 265569,
+        "volume": 825,
+        "label": "Sun 3",
+        "fullLabel": "Sun, May 3"
+      },
+      {
+        "day": 4,
+        "total": 334790,
+        "volume": 1271,
+        "label": "Mon 4",
+        "fullLabel": "Mon, May 4"
+      },
+      {
+        "day": 5,
+        "total": 307988,
+        "volume": 1142,
+        "label": "Tue 5",
+        "fullLabel": "Tue, May 5"
+      },
+      {
+        "day": 6,
+        "total": 303101,
+        "volume": 1063,
+        "label": "Wed 6",
+        "fullLabel": "Wed, May 6"
+      },
+      {
+        "day": 7,
+        "total": 296795,
+        "volume": 1098,
+        "label": "Thu 7",
+        "fullLabel": "Thu, May 7"
+      },
+      {
+        "day": 8,
+        "total": 275024,
+        "volume": 1063,
+        "label": "Fri 8",
+        "fullLabel": "Fri, May 8"
+      },
+      {
+        "day": 9,
+        "total": 419814,
+        "volume": 1393,
+        "label": "Sat 9",
+        "fullLabel": "Sat, May 9"
+      },
+      {
+        "day": 10,
+        "total": 289080,
+        "volume": 863,
+        "label": "Sun 10",
+        "fullLabel": "Sun, May 10"
+      },
+      {
+        "day": 11,
+        "total": 345518,
+        "volume": 1240,
+        "label": "Mon 11",
+        "fullLabel": "Mon, May 11"
+      },
+      {
+        "day": 12,
+        "total": 348779,
+        "volume": 1250,
+        "label": "Tue 12",
+        "fullLabel": "Tue, May 12"
+      },
+      {
+        "day": 13,
+        "total": 318516,
+        "volume": 1008,
+        "label": "Wed 13",
+        "fullLabel": "Wed, May 13"
+      },
+      {
+        "day": 14,
+        "total": 315373,
+        "volume": 1128,
+        "label": "Thu 14",
+        "fullLabel": "Thu, May 14"
+      },
+      {
+        "day": 15,
+        "total": 299906,
+        "volume": 1076,
+        "label": "Fri 15",
+        "fullLabel": "Fri, May 15"
+      },
+      {
+        "day": 16,
+        "total": 451021,
+        "volume": 1368,
+        "label": "Sat 16",
+        "fullLabel": "Sat, May 16"
+      },
+      {
+        "day": 17,
+        "total": 290749,
+        "volume": 905,
+        "label": "Sun 17",
+        "fullLabel": "Sun, May 17"
+      },
+      {
+        "day": 18,
+        "total": 349065,
+        "volume": 1275,
+        "label": "Mon 18",
+        "fullLabel": "Mon, May 18"
+      },
+      {
+        "day": 19,
+        "total": 320205,
+        "volume": 1119,
+        "label": "Tue 19",
+        "fullLabel": "Tue, May 19"
+      },
+      {
+        "day": 20,
+        "total": 288622,
+        "volume": 986,
+        "label": "Wed 20",
+        "fullLabel": "Wed, May 20"
+      },
+      {
+        "day": 21,
+        "total": 308397,
+        "volume": 1016,
+        "label": "Thu 21",
+        "fullLabel": "Thu, May 21"
+      },
+      {
+        "day": 22,
+        "total": 296604,
+        "volume": 1052,
+        "label": "Fri 22",
+        "fullLabel": "Fri, May 22"
+      },
+      {
+        "day": 23,
+        "total": 440358,
+        "volume": 1293,
+        "label": "Sat 23",
+        "fullLabel": "Sat, May 23"
+      },
+      {
+        "day": 24,
+        "total": 227645,
+        "volume": 758,
+        "label": "Sun 24",
+        "fullLabel": "Sun, May 24"
+      },
+      {
+        "day": 25,
+        "total": 354521,
+        "volume": 1251,
+        "label": "Mon 25",
+        "fullLabel": "Mon, May 25"
+      },
+      {
+        "day": 26,
+        "total": 257039,
+        "volume": 857,
+        "label": "Tue 26",
+        "fullLabel": "Tue, May 26"
+      },
+      {
+        "day": 27,
+        "total": 115655,
+        "volume": 378,
+        "label": "Wed 27",
+        "fullLabel": "Wed, May 27"
+      },
+      {
+        "day": 28,
+        "total": 165047,
+        "volume": 642,
+        "label": "Thu 28",
+        "fullLabel": "Thu, May 28"
+      },
+      {
+        "day": 29,
+        "total": 206750,
+        "volume": 686,
+        "label": "Fri 29",
+        "fullLabel": "Fri, May 29"
+      },
+      {
+        "day": 30,
+        "total": 349985,
+        "volume": 1165,
+        "label": "Sat 30",
+        "fullLabel": "Sat, May 30"
+      },
+      {
+        "day": 31,
+        "total": 209419,
+        "volume": 698,
+        "label": "Sun 31",
+        "fullLabel": "Sun, May 31"
+      }
+    ],
+    "specialties": [
+      {
+        "name": "Anesthesia",
+        "today": 0,
+        "mtdActual": 11704.64,
+        "mtdBudget": 0,
+        "mtdLY": 66.67,
+        "ytdActual": 62309.270000000004,
+        "ytdBudget": 0,
+        "ytdLY": 200.01
+      },
+      {
+        "name": "Cardiology",
+        "today": 4177.94,
+        "mtdActual": 416446.04,
+        "mtdBudget": 717171.3981011203,
+        "mtdLY": 430753.76,
+        "ytdActual": 2053009.9300000004,
+        "ytdBudget": 3035456.401645427,
+        "ytdLY": 1803845.8299999998
+      },
+      {
+        "name": "Dentist",
+        "today": 15180.789999999999,
+        "mtdActual": 699239.56,
+        "mtdBudget": 775155.805700094,
+        "mtdLY": 648278.8899999999,
+        "ytdActual": 3185316.700000001,
+        "ytdBudget": 3280877.707776638,
+        "ytdLY": 2646514.5600000005
+      },
+      {
+        "name": "Dermatology",
+        "today": 4961.2,
+        "mtdActual": 400570.85000000003,
+        "mtdBudget": 558387.0856893748,
+        "mtdLY": 516048.25000000006,
+        "ytdActual": 1858718.3599999999,
+        "ytdBudget": 2363395.4983979436,
+        "ytdLY": 2185263.36
+      },
+      {
+        "name": "Dietician",
+        "today": 0,
+        "mtdActual": 1080,
+        "mtdBudget": 9586.385713292497,
+        "mtdLY": 1280,
+        "ytdActual": 8500.01,
+        "ytdBudget": 40574.757943641605,
+        "ytdLY": 7344.05
+      },
+      {
+        "name": "EEG Technician",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 66.67
+      },
+      {
+        "name": "Endocrinology",
+        "today": 7021.69,
+        "mtdActual": 288654.30999999994,
+        "mtdBudget": 436447.31123218464,
+        "mtdLY": 343896.7299999999,
+        "ytdActual": 1397296.81,
+        "ytdBudget": 1847280.5641279523,
+        "ytdLY": 1293039.8700000006
+      },
+      {
+        "name": "ENT",
+        "today": 4559.1,
+        "mtdActual": 375148.61,
+        "mtdBudget": 477353.45636250626,
+        "mtdLY": 461027.54,
+        "ytdActual": 1631035.63,
+        "ytdBudget": 2020417.446651765,
+        "ytdLY": 1953682.3200000003
+      },
+      {
+        "name": "Family Medicine",
+        "today": 27063.399999999998,
+        "mtdActual": 877794.0399999998,
+        "mtdBudget": 1302753.9690892764,
+        "mtdLY": 804572.8500000001,
+        "ytdActual": 4339147.200000002,
+        "ytdBudget": 5513957.870756387,
+        "ytdLY": 3813280.2600000002
+      },
+      {
+        "name": "Gastroenterology",
+        "today": 4335.030000000001,
+        "mtdActual": 216770.84,
+        "mtdBudget": 332248.65382381063,
+        "mtdLY": 270933.25000000006,
+        "ytdActual": 1155981.2599999995,
+        "ytdBudget": 1406255.611779655,
+        "ytdLY": 1022444.7300000001
+      },
+      {
+        "name": "General Practice",
+        "today": 19059.819999999996,
+        "mtdActual": 743743.8499999997,
+        "mtdBudget": 1292259.24455989,
+        "mtdLY": 1202104.19,
+        "ytdActual": 3515860.41,
+        "ytdBudget": 5469538.532728438,
+        "ytdLY": 6413000.839999999
+      },
+      {
+        "name": "General Surgeon",
+        "today": 2557,
+        "mtdActual": 122955.91999999998,
+        "mtdBudget": 175004.30492399185,
+        "mtdLY": 152870.61000000002,
+        "ytdActual": 611864.0600000003,
+        "ytdBudget": 740712.6652060635,
+        "ytdLY": 668611.6000000003
+      },
+      {
+        "name": "Internal Medicine",
+        "today": 26190.829999999998,
+        "mtdActual": 1169222.7699999998,
+        "mtdBudget": 1398839.0534623938,
+        "mtdLY": 1036040.3099999998,
+        "ytdActual": 5145338.160000005,
+        "ytdBudget": 5920641.803265778,
+        "ytdLY": 4334829.9
+      },
+      {
+        "name": "Neuro Surgery",
+        "today": 0,
+        "mtdActual": 18724.28,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 50474.79999999999,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Neurology",
+        "today": 0,
+        "mtdActual": 82465.43999999999,
+        "mtdBudget": 101080.18383080723,
+        "mtdLY": 174856.40000000002,
+        "ytdActual": 409427.78,
+        "ytdBudget": 427825.88918229385,
+        "ytdLY": 757864.81
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "today": 29649.54,
+        "mtdActual": 1314836.9,
+        "mtdBudget": 1846009.1490195733,
+        "mtdLY": 1397973.7,
+        "ytdActual": 6297922.620000004,
+        "ytdBudget": 7813306.977556586,
+        "ytdLY": 5961799.93
+      },
+      {
+        "name": "Opthalmology",
+        "today": 6904.329999999999,
+        "mtdActual": 174610.67000000004,
+        "mtdBudget": 164519.5900633129,
+        "mtdLY": 149131.19,
+        "ytdActual": 588798.3000000003,
+        "ytdBudget": 696335.6934981266,
+        "ytdLY": 592341.3399999999
+      },
+      {
+        "name": "Orthopaedics",
+        "today": 13668.74,
+        "mtdActual": 806426.3799999999,
+        "mtdBudget": 901842.4568083968,
+        "mtdLY": 830659.25,
+        "ytdActual": 3384846.1300000013,
+        "ytdBudget": 3817083.985840583,
+        "ytdLY": 3970805.4400000004
+      },
+      {
+        "name": "Paediatrics",
+        "today": 16670.839999999997,
+        "mtdActual": 604988.1599999999,
+        "mtdBudget": 1333321.22151999,
+        "mtdLY": 909037.0699999998,
+        "ytdActual": 3135865.6999999997,
+        "ytdBudget": 5643334.979655591,
+        "ytdLY": 4414154.39
+      },
+      {
+        "name": "Physiotherapy",
+        "today": 21388.170000000002,
+        "mtdActual": 726274.4500000001,
+        "mtdBudget": 736342.1488344648,
+        "mtdLY": 707574.91,
+        "ytdActual": 3134989.110000001,
+        "ytdBudget": 3116597.364868387,
+        "ytdLY": 2949312.5700000008
+      },
+      {
+        "name": "Plastic Surgeon",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 335.18205,
+        "mtdLY": 1796.19,
+        "ytdActual": 700.6,
+        "ytdBudget": 1418.6713274999877,
+        "ytdLY": 18500.989999999998
+      },
+      {
+        "name": "Psychiatry",
+        "today": 760,
+        "mtdActual": 17023.97,
+        "mtdBudget": 16795.087812,
+        "mtdLY": 214.5,
+        "ytdActual": 65047.510000000024,
+        "ytdBudget": 71085.87563602798,
+        "ytdLY": 214.5
+      },
+      {
+        "name": "Pulmonology",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Registered Nurse",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Urology",
+        "today": 3831.28,
+        "mtdActual": 217212.83000000002,
+        "mtdBudget": 516724.0175714306,
+        "mtdLY": 209595.46,
+        "ytdActual": 1093464.8099999998,
+        "ytdBudget": 2187054.909292393,
+        "ytdLY": 878312.33
+      },
+      {
+        "name": "Vascular Surgeon",
+        "today": 1439.25,
+        "mtdActual": 24570.449999999997,
+        "mtdBudget": 17326.022858518503,
+        "mtdLY": 9021.68,
+        "ytdActual": 79854.93999999997,
+        "ytdBudget": 73333.07928926853,
+        "ytdLY": 44653.96
+      },
+      {
+        "name": "Nursing Care",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 1323.76,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Hair Transplant",
+        "today": 0,
+        "mtdActual": 128361.84,
+        "mtdBudget": 240356.42587575136,
+        "mtdLY": 33765.74,
+        "ytdActual": 635593.98,
+        "ytdBudget": 1017318.1104725162,
+        "ytdLY": 33765.74
+      }
+    ],
+    "ip": {
+      "mtdActual": 1048665.8199999998,
+      "mtdLY": 1028689.8100000002,
+      "mtdBudget": 0,
+      "volume": 133,
+      "volumeLY": 170,
+      "ytdActual": 0,
+      "ytdLY": 0
+    },
+    "ipSpecs": [
+      {
+        "name": "Urology",
+        "mtdActual": 255771.40999999995,
+        "mtdLY": 172907.56,
+        "mtdBudget": 219457.26342093752,
+        "mtdVolume": 24,
+        "mtdVolLY": 18
+      },
+      {
+        "name": "Gastroenterology",
+        "mtdActual": 137258.16,
+        "mtdLY": 181362.55000000005,
+        "mtdBudget": 189224.06932500526,
+        "mtdVolume": 24,
+        "mtdVolLY": 37
+      },
+      {
+        "name": "General Surgeon",
+        "mtdActual": 158289.52000000005,
+        "mtdLY": 276764.17000000004,
+        "mtdBudget": 320481.8368792499,
+        "mtdVolume": 22,
+        "mtdVolLY": 49
+      },
+      {
+        "name": "Orthopaedics",
+        "mtdActual": 103103.93,
+        "mtdLY": 129336.93000000001,
+        "mtdBudget": 183443.35326482964,
+        "mtdVolume": 21,
+        "mtdVolLY": 22
+      },
+      {
+        "name": "Opthalmology",
+        "mtdActual": 18033.59,
+        "mtdLY": 55230.119999999995,
+        "mtdBudget": 87036.10223535713,
+        "mtdVolume": 3,
+        "mtdVolLY": 8
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "mtdActual": 129081.32999999999,
+        "mtdLY": 154354.90000000002,
+        "mtdBudget": 294957.9547071919,
+        "mtdVolume": 17,
+        "mtdVolLY": 30
+      },
+      {
+        "name": "ENT",
+        "mtdActual": 89926.1,
+        "mtdLY": 36438.94,
+        "mtdBudget": 123752.69269564655,
+        "mtdVolume": 9,
+        "mtdVolLY": 4
+      },
+      {
+        "name": "Vascular Surgeon",
+        "mtdActual": 124415.24,
+        "mtdLY": 22294.64,
+        "mtdBudget": 78136.15004999998,
+        "mtdVolume": 9,
+        "mtdVolLY": 2
+      },
+      {
+        "name": "Neuro Surgery",
+        "mtdActual": 32786.54,
+        "mtdLY": 0,
+        "mtdBudget": 0,
+        "mtdVolume": 4,
+        "mtdVolLY": 0
+      }
+    ],
+    "summary": "Revenue AED 15.5M (-8.3% vs LY). DSU led with AED 4.2M."
+  },
+  {
+    "month": "Apr 2026",
+    "monthKey": "Apr-2026",
+    "revenue": 14703149,
+    "lyRevenue": 15060626,
+    "budget": 19775285,
+    "opRevenue": 8338688.16,
+    "opLY": 8541426.139999999,
+    "ipRevenue": 1116805.81,
+    "ipLY": 1034436.8800000001,
+    "ipCases": 149,
+    "days": 30,
+    "topClinic": "DSU",
+    "topClinicRev": 3990060,
+    "dsr": {
+      "todayRev": 512406,
+      "mtdActual": 14703149,
+      "mtdLY": 15060626,
+      "ytdActual": 56165378,
+      "ytdLY": 57513174,
+      "ytdBudget": 66413127,
+      "opMtdVolume": 30856,
+      "daysElapsed": 30
+    },
+    "clinics": [
+      {
+        "loc": "DSU",
+        "mtd": 3990060,
+        "mtdLY": 3323949,
+        "ytd": 15348523,
+        "ytdLY": 13293327,
+        "vol": 5351,
+        "volLY": 5289
+      },
+      {
+        "loc": "Silicon",
+        "mtd": 1863738,
+        "mtdLY": 2167816,
+        "ytd": 7363415,
+        "ytdLY": 7726092,
+        "vol": 4381,
+        "volLY": 6420
+      },
+      {
+        "loc": "Qusais",
+        "mtd": 1726455,
+        "mtdLY": 2060304,
+        "ytd": 6659289,
+        "ytdLY": 7963137,
+        "vol": 3563,
+        "volLY": 5569
+      },
+      {
+        "loc": "DG",
+        "mtd": 1028151,
+        "mtdLY": 1365170,
+        "ytd": 4292711,
+        "ytdLY": 5164423,
+        "vol": 2854,
+        "volLY": 5359
+      },
+      {
+        "loc": "Intl City",
+        "mtd": 940501,
+        "mtdLY": 1001673,
+        "ytd": 3801577,
+        "ytdLY": 3980169,
+        "vol": 0,
+        "volLY": 0
+      },
+      {
+        "loc": "Nahda",
+        "mtd": 891400,
+        "mtdLY": 949456,
+        "ytd": 3304123,
+        "ytdLY": 3907650,
+        "vol": 2139,
+        "volLY": 3112
+      },
+      {
+        "loc": "Warqa",
+        "mtd": 869291,
+        "mtdLY": 822665,
+        "ytd": 3312450,
+        "ytdLY": 3092324,
+        "vol": 2139,
+        "volLY": 3112
+      },
+      {
+        "loc": "Karama",
+        "mtd": 706900,
+        "mtdLY": 704268,
+        "ytd": 2659074,
+        "ytdLY": 2774815,
+        "vol": 1902,
+        "volLY": 2392
+      },
+      {
+        "loc": "Arabian",
+        "mtd": 682495,
+        "mtdLY": 414852,
+        "ytd": 2202120,
+        "ytdLY": 1629384,
+        "vol": 1224,
+        "volLY": 775
+      },
+      {
+        "loc": "Tecom",
+        "mtd": 645111,
+        "mtdLY": 917268,
+        "ytd": 2270198,
+        "ytdLY": 3637959,
+        "vol": 1469,
+        "volLY": 2949
+      },
+      {
+        "loc": "Fest Plaza",
+        "mtd": 570915,
+        "mtdLY": 743209,
+        "ytd": 2362146,
+        "ytdLY": 2894936,
+        "vol": 1107,
+        "volLY": 1766
+      },
+      {
+        "loc": "JVC",
+        "mtd": 312104,
+        "mtdLY": 0,
+        "ytd": 955887,
+        "ytdLY": 0,
+        "vol": 685,
+        "volLY": 0
+      },
+      {
+        "loc": "Stationed",
+        "mtd": 98850,
+        "mtdLY": 101973,
+        "ytd": 336748,
+        "ytdLY": 390072,
+        "vol": 572,
+        "volLY": 1004
+      },
+      {
+        "loc": "Staff DIP",
+        "mtd": 39664,
+        "mtdLY": 20429,
+        "ytd": 134750,
+        "ytdLY": 95877,
+        "vol": 793,
+        "volLY": 348
+      },
+      {
+        "loc": "Staff DFC",
+        "mtd": 0,
+        "mtdLY": 185781,
+        "ytd": 0,
+        "ytdLY": 454058,
+        "vol": 793,
+        "volLY": 348
+      }
+    ],
+    "daily": [
+      {
+        "day": 1,
+        "total": 225691,
+        "volume": 895,
+        "label": "Wed 1",
+        "fullLabel": "Wed, Apr 1"
+      },
+      {
+        "day": 2,
+        "total": 293436,
+        "volume": 962,
+        "label": "Thu 2",
+        "fullLabel": "Thu, Apr 2"
+      },
+      {
+        "day": 3,
+        "total": 276356,
+        "volume": 866,
+        "label": "Fri 3",
+        "fullLabel": "Fri, Apr 3"
+      },
+      {
+        "day": 4,
+        "total": 384962,
+        "volume": 1237,
+        "label": "Sat 4",
+        "fullLabel": "Sat, Apr 4"
+      },
+      {
+        "day": 5,
+        "total": 204238,
+        "volume": 681,
+        "label": "Sun 5",
+        "fullLabel": "Sun, Apr 5"
+      },
+      {
+        "day": 6,
+        "total": 313362,
+        "volume": 1140,
+        "label": "Mon 6",
+        "fullLabel": "Mon, Apr 6"
+      },
+      {
+        "day": 7,
+        "total": 315304,
+        "volume": 1036,
+        "label": "Tue 7",
+        "fullLabel": "Tue, Apr 7"
+      },
+      {
+        "day": 8,
+        "total": 303244,
+        "volume": 955,
+        "label": "Wed 8",
+        "fullLabel": "Wed, Apr 8"
+      },
+      {
+        "day": 9,
+        "total": 258852,
+        "volume": 946,
+        "label": "Thu 9",
+        "fullLabel": "Thu, Apr 9"
+      },
+      {
+        "day": 10,
+        "total": 257609,
+        "volume": 925,
+        "label": "Fri 10",
+        "fullLabel": "Fri, Apr 10"
+      },
+      {
+        "day": 11,
+        "total": 351908,
+        "volume": 1154,
+        "label": "Sat 11",
+        "fullLabel": "Sat, Apr 11"
+      },
+      {
+        "day": 12,
+        "total": 242488,
+        "volume": 764,
+        "label": "Sun 12",
+        "fullLabel": "Sun, Apr 12"
+      },
+      {
+        "day": 13,
+        "total": 335142,
+        "volume": 1216,
+        "label": "Mon 13",
+        "fullLabel": "Mon, Apr 13"
+      },
+      {
+        "day": 14,
+        "total": 293738,
+        "volume": 1072,
+        "label": "Tue 14",
+        "fullLabel": "Tue, Apr 14"
+      },
+      {
+        "day": 15,
+        "total": 260673,
+        "volume": 932,
+        "label": "Wed 15",
+        "fullLabel": "Wed, Apr 15"
+      },
+      {
+        "day": 16,
+        "total": 299852,
+        "volume": 981,
+        "label": "Thu 16",
+        "fullLabel": "Thu, Apr 16"
+      },
+      {
+        "day": 17,
+        "total": 298184,
+        "volume": 1011,
+        "label": "Fri 17",
+        "fullLabel": "Fri, Apr 17"
+      },
+      {
+        "day": 18,
+        "total": 424639,
+        "volume": 1277,
+        "label": "Sat 18",
+        "fullLabel": "Sat, Apr 18"
+      },
+      {
+        "day": 19,
+        "total": 243064,
+        "volume": 775,
+        "label": "Sun 19",
+        "fullLabel": "Sun, Apr 19"
+      },
+      {
+        "day": 20,
+        "total": 328339,
+        "volume": 1164,
+        "label": "Mon 20",
+        "fullLabel": "Mon, Apr 20"
+      },
+      {
+        "day": 21,
+        "total": 326630,
+        "volume": 1099,
+        "label": "Tue 21",
+        "fullLabel": "Tue, Apr 21"
+      },
+      {
+        "day": 22,
+        "total": 280842,
+        "volume": 1004,
+        "label": "Wed 22",
+        "fullLabel": "Wed, Apr 22"
+      },
+      {
+        "day": 23,
+        "total": 313460,
+        "volume": 1020,
+        "label": "Thu 23",
+        "fullLabel": "Thu, Apr 23"
+      },
+      {
+        "day": 24,
+        "total": 275099,
+        "volume": 998,
+        "label": "Fri 24",
+        "fullLabel": "Fri, Apr 24"
+      },
+      {
+        "day": 25,
+        "total": 411782,
+        "volume": 1280,
+        "label": "Sat 25",
+        "fullLabel": "Sat, Apr 25"
+      },
+      {
+        "day": 26,
+        "total": 238170,
+        "volume": 818,
+        "label": "Sun 26",
+        "fullLabel": "Sun, Apr 26"
+      },
+      {
+        "day": 27,
+        "total": 353028,
+        "volume": 1293,
+        "label": "Mon 27",
+        "fullLabel": "Mon, Apr 27"
+      },
+      {
+        "day": 28,
+        "total": 342980,
+        "volume": 1135,
+        "label": "Tue 28",
+        "fullLabel": "Tue, Apr 28"
+      },
+      {
+        "day": 29,
+        "total": 311353,
+        "volume": 1078,
+        "label": "Wed 29",
+        "fullLabel": "Wed, Apr 29"
+      },
+      {
+        "day": 30,
+        "total": 329104,
+        "volume": 1101,
+        "label": "Thu 30",
+        "fullLabel": "Thu, Apr 30"
+      }
+    ],
+    "specialties": [
+      {
+        "name": "Anesthesia",
+        "today": 275.73,
+        "mtdActual": 13429.79,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 50604.630000000005,
+        "ytdBudget": 0,
+        "ytdLY": 133.34
+      },
+      {
+        "name": "Cardiology",
+        "today": 27830.339999999997,
+        "mtdActual": 414830.58,
+        "mtdBudget": 667652.4206131753,
+        "mtdLY": 363414.12,
+        "ytdActual": 1636563.8900000004,
+        "ytdBudget": 2318285.0035443087,
+        "ytdLY": 1373092.07
+      },
+      {
+        "name": "Dentist",
+        "today": 36787.990000000005,
+        "mtdActual": 712187.31,
+        "mtdBudget": 721633.1429255523,
+        "mtdLY": 585094.0799999998,
+        "ytdActual": 2486077.1400000015,
+        "ytdBudget": 2505721.902076544,
+        "ytdLY": 1998235.67
+      },
+      {
+        "name": "Dermatology",
+        "today": 19690.26,
+        "mtdActual": 409071,
+        "mtdBudget": 519831.78691557643,
+        "mtdLY": 468115.79000000004,
+        "ytdActual": 1458147.51,
+        "ytdBudget": 1805008.4127085686,
+        "ytdLY": 1669215.1099999999
+      },
+      {
+        "name": "Dietician",
+        "today": 300,
+        "mtdActual": 1960.01,
+        "mtdBudget": 8924.4686045174,
+        "mtdLY": 1780.96,
+        "ytdActual": 7420.01,
+        "ytdBudget": 30988.37223034909,
+        "ytdLY": 6064.05
+      },
+      {
+        "name": "EEG Technician",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 66.67,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 66.67
+      },
+      {
+        "name": "Endocrinology",
+        "today": 13254.36,
+        "mtdActual": 365646.37000000005,
+        "mtdBudget": 406311.66355186084,
+        "mtdLY": 288294.68,
+        "ytdActual": 1108642.4999999998,
+        "ytdBudget": 1410833.2528957685,
+        "ytdLY": 949143.1400000001
+      },
+      {
+        "name": "ENT",
+        "today": 9006.189999999999,
+        "mtdActual": 270571.33999999997,
+        "mtdBudget": 444393.33675651666,
+        "mtdLY": 418967.48,
+        "ytdActual": 1255887.02,
+        "ytdBudget": 1543063.990289258,
+        "ytdLY": 1492654.7800000003
+      },
+      {
+        "name": "Gastroenterology",
+        "today": 6406.360000000001,
+        "mtdActual": 239709.8800000001,
+        "mtdBudget": 309307.6753454951,
+        "mtdLY": 203016.59000000003,
+        "ytdActual": 915396.1399999999,
+        "ytdBudget": 1074006.9579558454,
+        "ytdLY": 751511.4800000001
+      },
+      {
+        "name": "General Practice",
+        "today": 18287.13,
+        "mtdActual": 750813.9399999998,
+        "mtdBudget": 1203031.820530736,
+        "mtdLY": 1191598.0100000002,
+        "ytdActual": 2772116.5600000005,
+        "ytdBudget": 4177279.2881685486,
+        "ytdLY": 5210896.650000001
+      },
+      {
+        "name": "General Surgeon",
+        "today": 2406.2,
+        "mtdActual": 135067.87,
+        "mtdBudget": 162920.6743459041,
+        "mtdLY": 127338.00999999998,
+        "ytdActual": 488908.14000000013,
+        "ytdBudget": 565708.3602820717,
+        "ytdLY": 515740.99000000005
+      },
+      {
+        "name": "Internal Medicine",
+        "today": 33513.13,
+        "mtdActual": 1072756.8200000003,
+        "mtdBudget": 1302252.5473899697,
+        "mtdLY": 919713.47,
+        "ytdActual": 3976115.3900000015,
+        "ytdBudget": 4521802.749803381,
+        "ytdLY": 3298789.590000001
+      },
+      {
+        "name": "Neuro Surgery",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Neurology",
+        "today": 4686.83,
+        "mtdActual": 108122.26,
+        "mtdBudget": 94100.83780439288,
+        "mtdLY": 153600.46,
+        "ytdActual": 358712.86000000004,
+        "ytdBudget": 326745.70535148657,
+        "ytdLY": 583008.4099999999
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "today": 47053.659999999996,
+        "mtdActual": 1406187.5900000003,
+        "mtdBudget": 1718546.6125396234,
+        "mtdLY": 1223559.39,
+        "ytdActual": 4983085.720000002,
+        "ytdBudget": 5967297.828537012,
+        "ytdLY": 4563826.2299999995
+      },
+      {
+        "name": "Opthalmology",
+        "today": 0,
+        "mtdActual": 130763.16000000002,
+        "mtdBudget": 153159.9040827484,
+        "mtdLY": 142562.79,
+        "ytdActual": 414187.6300000001,
+        "ytdBudget": 531816.1034348139,
+        "ytdLY": 443210.15
+      },
+      {
+        "name": "Orthopaedics",
+        "today": 29189.36,
+        "mtdActual": 737846.3899999998,
+        "mtdBudget": 839572.3824097083,
+        "mtdLY": 806767.2699999999,
+        "ytdActual": 2578419.750000001,
+        "ytdBudget": 2915241.5290321857,
+        "ytdLY": 3140146.1899999995
+      },
+      {
+        "name": "Paediatrics",
+        "today": 16414.8,
+        "mtdActual": 485573.19,
+        "mtdBudget": 1241258.5657483514,
+        "mtdLY": 837400.55,
+        "ytdActual": 2530877.5400000005,
+        "ytdBudget": 4310013.758135599,
+        "ytdLY": 3505117.32
+      },
+      {
+        "name": "Physiotherapy",
+        "today": 31183.989999999998,
+        "mtdActual": 694331.2300000001,
+        "mtdBudget": 685499.4766530266,
+        "mtdLY": 614763.2899999999,
+        "ytdActual": 2408714.66,
+        "ytdBudget": 2380255.216033921,
+        "ytdLY": 2241737.6600000006
+      },
+      {
+        "name": "Plastic Surgeon",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 312.0385274999951,
+        "mtdLY": 0,
+        "ytdActual": 700.6,
+        "ytdBudget": 1083.4892774999869,
+        "ytdLY": 16704.8
+      },
+      {
+        "name": "Psychiatry",
+        "today": 0,
+        "mtdActual": 11035.569999999998,
+        "mtdBudget": 15635.42698688547,
+        "mtdLY": 0,
+        "ytdActual": 48023.540000000015,
+        "ytdBudget": 54290.78782402799,
+        "ytdLY": 0
+      },
+      {
+        "name": "Pulmonology",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Registered Nurse",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 0,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Urology",
+        "today": 10112.9,
+        "mtdActual": 234321.26999999996,
+        "mtdBudget": 481045.45445339556,
+        "mtdLY": 186779.56999999998,
+        "ytdActual": 876251.98,
+        "ytdBudget": 1670330.8917209622,
+        "ytdLY": 668716.8700000002
+      },
+      {
+        "name": "Vascular Surgeon",
+        "today": 0,
+        "mtdActual": 26313.170000000002,
+        "mtdBudget": 16129.702232572925,
+        "mtdLY": 8592.96,
+        "ytdActual": 55284.48999999999,
+        "ytdBudget": 56007.05643075,
+        "ytdLY": 35632.28
+      },
+      {
+        "name": "Nursing Care",
+        "today": 0,
+        "mtdActual": 0,
+        "mtdBudget": 0,
+        "mtdLY": 0,
+        "ytdActual": 1323.76,
+        "ytdBudget": 0,
+        "ytdLY": 0
+      },
+      {
+        "name": "Hair Transplant",
+        "today": 0,
+        "mtdActual": 118149.42000000001,
+        "mtdBudget": 223760.38694623174,
+        "mtdLY": 0,
+        "ytdActual": 507232.13999999996,
+        "ytdBudget": 776961.6845967649,
+        "ytdLY": 0
+      }
+    ],
+    "ip": {
+      "mtdActual": 1116805.81,
+      "mtdLY": 1034436.8800000001,
+      "mtdBudget": 0,
+      "volume": 149,
+      "volumeLY": 147,
+      "ytdActual": 0,
+      "ytdLY": 0
+    },
+    "ipSpecs": [
+      {
+        "name": "Urology",
+        "mtdActual": 150015.25,
+        "mtdLY": 177331.18,
+        "mtdBudget": 179525.94180599716,
+        "mtdVolume": 16,
+        "mtdVolLY": 18
+      },
+      {
+        "name": "Gastroenterology",
+        "mtdActual": 129998.37,
+        "mtdLY": 184222.53000000003,
+        "mtdBudget": 154793.82513203193,
+        "mtdVolume": 24,
+        "mtdVolLY": 40
+      },
+      {
+        "name": "General Surgeon",
+        "mtdActual": 203063.40999999997,
+        "mtdLY": 208177.15999999997,
+        "mtdBudget": 262168.60039445,
+        "mtdVolume": 28,
+        "mtdVolLY": 38
+      },
+      {
+        "name": "Orthopaedics",
+        "mtdActual": 128872.47000000002,
+        "mtdLY": 74650.43000000001,
+        "mtdBudget": 150064.9386106252,
+        "mtdVolume": 21,
+        "mtdVolLY": 0
+      },
+      {
+        "name": "Plastic Surgeon",
+        "mtdActual": 0,
+        "mtdLY": 15000,
+        "mtdBudget": 0,
+        "mtdVolume": 0,
+        "mtdVolLY": 1
+      },
+      {
+        "name": "Opthalmology",
+        "mtdActual": 59213.130000000005,
+        "mtdLY": 60674.17,
+        "mtdBudget": 71199.45806922337,
+        "mtdVolume": 8,
+        "mtdVolLY": 9
+      },
+      {
+        "name": "Obstetrics & Gynaecology",
+        "mtdActual": 160596.65,
+        "mtdLY": 155693.99,
+        "mtdBudget": 241288.91332437584,
+        "mtdVolume": 29,
+        "mtdVolLY": 27
+      },
+      {
+        "name": "ENT",
+        "mtdActual": 85100.78,
+        "mtdLY": 46042.13,
+        "mtdBudget": 101235.28545327921,
+        "mtdVolume": 9,
+        "mtdVolLY": 5
+      },
+      {
+        "name": "Vascular Surgeon",
+        "mtdActual": 192069.75999999998,
+        "mtdLY": 112645.29000000001,
+        "mtdBudget": 63918.895679998976,
+        "mtdVolume": 12,
+        "mtdVolLY": 9
+      },
+      {
+        "name": "Neuro Surgery",
+        "mtdActual": 7875.99,
+        "mtdLY": 0,
+        "mtdBudget": 0,
+        "mtdVolume": 2,
+        "mtdVolLY": 0
+      }
+    ],
+    "summary": "Revenue AED 14.7M (-2.4% vs LY). DSU led with AED 4.0M."
+  }
+]
