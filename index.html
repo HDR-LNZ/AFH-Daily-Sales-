@@ -3073,25 +3073,29 @@ function App() {
     e.target.value = "";
   }, [userMonthlyHistory]);
 
-  const syncFromCloud = useCallback(async () => {
-    try {
-      const resp = await fetch("https://raw.githubusercontent.com/HDR-LNZ/afh-daily-sales-/main/state.json?" + Date.now());
-      if (!resp.ok) { alert("No cloud state found. Export from your other computer first."); return; }
-      const data = await resp.json();
-      if (!Array.isArray(data) || !data.every(m => m.monthKey && m.revenue != null)) { alert("Invalid cloud state format."); return; }
-      const existing = userMonthlyHistory || [];
-      const merged = [...existing];
-      let updated = 0, added = 0;
-      data.forEach(item => {
-        const idx = merged.findIndex(m => m.monthKey === item.monthKey);
-        if (idx >= 0) { merged[idx] = item; updated++; }
-        else { merged.push(item); added++; }
-      });
-      merged.sort((a, b) => new Date(b.month) - new Date(a.month));
-      setUserMonthlyHistory(merged);
-      try { const json = JSON.stringify(merged); localStorage.setItem("hh_user_monthly_history", json); localStorage.setItem("hh_user_monthly_history_backup", json); } catch(e) {}
-      alert("Cloud sync complete: " + added + " month(s) added, " + updated + " month(s) updated.");
-    } catch (err) { alert("Sync failed: " + err.message); }
+  const syncFromCloud = useCallback(() => {
+    fetch("https://raw.githubusercontent.com/HDR-LNZ/afh-daily-sales-/main/state.json?" + Date.now())
+      .then(function(resp) {
+        if (!resp.ok) { alert("No cloud state found. Export from your other computer first."); return; }
+        return resp.json();
+      })
+      .then(function(data) {
+        if (!data) return;
+        if (!Array.isArray(data) || !data.every(function(m) { return m.monthKey && m.revenue != null; })) { alert("Invalid cloud state format."); return; }
+        var existing = userMonthlyHistory || [];
+        var merged = [].concat(existing);
+        var updated = 0, added = 0;
+        data.forEach(function(item) {
+          var idx = merged.findIndex(function(m) { return m.monthKey === item.monthKey; });
+          if (idx >= 0) { merged[idx] = item; updated++; }
+          else { merged.push(item); added++; }
+        });
+        merged.sort(function(a, b) { return new Date(b.month) - new Date(a.month); });
+        setUserMonthlyHistory(merged);
+        try { var json = JSON.stringify(merged); localStorage.setItem("hh_user_monthly_history", json); localStorage.setItem("hh_user_monthly_history_backup", json); } catch(e) {}
+        alert("Cloud sync complete: " + added + " month(s) added, " + updated + " month(s) updated.");
+      })
+      .catch(function(err) { alert("Sync failed: " + err.message); });
   }, [userMonthlyHistory]);
 
   React.useEffect(() => {
