@@ -3747,7 +3747,7 @@ function App() {
 
     // Exclude technician / support specialties from the "areas of concern" call-out —
     // they're typically tiny line items and not service-line decisions
-    const NON_CLINICAL_SPECS = /technician|nursing|laser|sonographer|registered nurse|anesthesia/i;
+    const NON_CLINICAL_SPECS = /technician|nursing|laser|sonographer|registered nurse|anesthesia|general practice/i;
     const clinicalUnder = specialties.filter(s => s.ytdVarLY < 0 && !NON_CLINICAL_SPECS.test(s.name || ""));
     if (clinicalUnder.length > 0) {
       const worst = [...clinicalUnder].filter(s => s.ytdLY > 0).sort((a,b) => a.ytdVarLY - b.ytdVarLY).slice(0,3).map(s => s.name);
